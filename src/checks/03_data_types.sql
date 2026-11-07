@@ -1,0 +1,1 @@
+-- non-numeric price / freight / payment, unparseable dates

@@ -1,0 +1,1 @@
+-- NULL / empty customer_id, order_id, product_id, etc.

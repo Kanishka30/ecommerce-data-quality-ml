@@ -1,0 +1,8 @@
+paths:
+  raw: data/raw
+  injected: data/injected
+  db: db/olist.db
+  reports: reports/output
+injection:
+  seed: null        # null = random each run (seed is logged); set a number to replay
+  rate: 0.001       # fraction of rows to corrupt per defect type

@@ -1,0 +1,1 @@
+-- price >= 0, delivery >= purchase, review_score 1-5, payment > 0

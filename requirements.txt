@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+pytest
+pytest-html
+jinja2
+matplotlib
+seaborn
+jupyter
+pyyaml

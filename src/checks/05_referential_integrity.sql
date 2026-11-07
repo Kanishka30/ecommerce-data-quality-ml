@@ -1,0 +1,1 @@
+-- orders->customers, items->orders/products/sellers, payments->orders, reviews->orders

@@ -1,0 +1,6 @@
+db/*.db
+data/injected/
+data/raw/*.csv
+reports/output/
+__pycache__/
+.ipynb_checkpoints/
