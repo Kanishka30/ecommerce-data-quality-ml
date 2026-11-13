@@ -1,15 +1,78 @@
-name: dq-pipeline
-on: [push, pull_request]
+name: Data quality pipeline
+
+# Runs the WHOLE framework on every push / pull request, on FAKE Olist-shaped data
+# (the real Olist CSVs are never stored in Git). Fails (red) if a defect is missed,
+# a reconciliation equation breaks, the target has errors, or any test fails.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "Defect seed (leave empty to use the run number)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
 jobs:
-  run:
+  pipeline:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SEED: ${{ github.event.inputs.seed || github.run_number }}
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
-        with: {python-version: '3.11'}
-      - run: pip install -r requirements.txt
-      # raw CSVs are not in git; add a small sample dataset in data/raw for CI
-      - run: python run_pipeline.py
-      - uses: actions/upload-artifact@v4
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Make fake Olist-shaped sample data
+        run: python tools/make_sample_data.py
+
+      - name: 1. Inject random defects (seed ${{ env.SEED }})
+        run: python -m src.injection.inject_defects --seed "$SEED"
+
+      - name: 2. Load staging
+        run: python -m src.staging.load_staging
+
+      - name: 3. Run SQL checks on staging
+        run: python -m src.checks.run_checks --stage staging
+
+      - name: 4. Quarantine bad rows and build the typed target
+        run: python -m src.etl.build_target
+
+      - name: 5. Reconcile (row counts and money totals)
+        run: python -m src.etl.reconcile
+
+      - name: 6. EDA and model (on validated data only)
+        run: |
+          python -m analytics.eda
+          python -m analytics.train_model
+          python -m analytics.compare_dirty_vs_clean
+
+      - name: 7. Build the HTML report
+        run: python -m reports.generate_report
+
+      - name: 8. Tests
+        run: pytest --html=reports/output/pytest_report.html --self-contained-html
+
+      - name: Upload report
         if: always()
-        with: {name: reports, path: reports/output}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dq-report-seed-${{ env.SEED }}
+          path: |
+            reports/output/report.html
+            reports/output/pytest_report.html
+            reports/output/injection_manifest.json
+            reports/output/reconciliation.json
+          if-no-files-found: ignore
