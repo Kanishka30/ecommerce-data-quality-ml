@@ -1,6 +1,18 @@
+# virtual environments
+venv/
+.venv/
+
+# data and database (real Olist data must never go to Git)
 db/*.db
+db/*.db-*
 data/injected/
 data/raw/*.csv
+
+# generated output (report, charts, trained model)
 reports/output/
+
+# python and tool caches
 __pycache__/
+*.pyc
+.pytest_cache/
 .ipynb_checkpoints/

@@ -1,1 +1,467 @@
-<!-- Sections: 1 Run info (seed) 2 Defects injected vs found 3 Reconciliation 4 Test results 5 EDA highlights 6 Model performance 6b Dirty vs clean 7 Verdict -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Quality Report: Olist ETL</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f6f4; --surface: #fcfcfb; --ink: #0b0b0b; --ink2: #52514e; --ink3: #75746e;
+  --line: #e4e3de; --track: #e6e5df;
+  --blue: #2a78d6; --orange: #eb6834; --good: #0ca30c; --crit: #d03b3b; --warn: #c98500;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121211; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --ink3: #97968c;
+    --line: #2e2e2b; --track: #2b2b28;
+    --blue: #3987e5; --orange: #d95926; --good: #0ca30c; --crit: #d03b3b; --warn: #eda100;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; color: var(--ink); background: var(--bg);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+h2 { font-size: 20px; margin: 40px 0 4px; letter-spacing: -0.005em; }
+h3 { font-size: 15px; margin: 0 0 8px; }
+.sub { color: var(--ink2); margin: 0 0 16px; }
+.muted { color: var(--ink3); }
+.small { font-size: 13px; }
+code, .mono { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.9em; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 20px; color: var(--ink2); font-size: 13px; margin-bottom: 20px; }
+.meta b { color: var(--ink); font-weight: 600; }
+
+/* verdict */
+.verdict { display: flex; gap: 14px; align-items: flex-start; border-left: 6px solid var(--good); }
+.verdict.bad { border-left-color: var(--crit); }
+.verdict .icon { font-size: 22px; line-height: 1.2; color: var(--good); }
+.verdict.bad .icon { color: var(--crit); }
+.verdict strong { display: block; font-size: 17px; }
+
+/* kpi tiles */
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0 8px; }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.kpi .l { color: var(--ink2); font-size: 13px; }
+.kpi .v { font-size: 28px; font-weight: 650; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.kpi .n { color: var(--ink3); font-size: 12px; }
+
+/* tables */
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+th { font-size: 12px; font-weight: 600; color: var(--ink2); text-transform: none; }
+td.num, th.num { text-align: right; }
+tr:last-child td { border-bottom: 0; }
+.tablewrap { overflow-x: auto; }
+
+/* bars */
+.track { background: var(--track); border-radius: 4px; height: 12px; min-width: 120px; position: relative; overflow: hidden; }
+.fill { background: var(--blue); height: 100%; border-radius: 4px; }
+.barcell { display: flex; align-items: center; gap: 10px; }
+.barcell .pct { width: 48px; text-align: right; font-weight: 600; }
+.hbar { display: grid; grid-template-columns: minmax(150px, 280px) 1fr 56px; gap: 12px; align-items: center; padding: 6px 0; }
+.hbar .name { color: var(--ink); }
+.hbar .val { text-align: left; font-weight: 600; font-variant-numeric: tabular-nums; }
+.hbar .bar { height: 14px; border-radius: 4px; background: var(--blue); min-width: 2px; }
+.hbar .bar.dup { background: var(--ink3); }
+.seg { display: flex; gap: 2px; height: 14px; border-radius: 4px; overflow: hidden; min-width: 160px; }
+.seg .t { background: var(--blue); }
+.seg .q { background: var(--orange); min-width: 3px; }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--ink2); margin: 4px 0 10px; }
+.sw { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: baseline; }
+
+/* badges: always icon + label, never color alone */
+.badge { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 13px; white-space: nowrap; }
+.badge i { font-style: normal; font-size: 15px; }
+.badge.pass i { color: var(--good); }
+.badge.fail i { color: var(--crit); }
+.badge.info i { color: var(--warn); }
+
+/* before / after */
+.ba { display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; align-items: center; }
+.ba .box { text-align: center; padding: 14px 8px; }
+.ba .big { font-size: 40px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.ba .arrow { font-size: 28px; color: var(--ink3); }
+
+/* details / chips */
+details { border-top: 1px solid var(--line); padding: 10px 0; }
+details:first-of-type { border-top: 0; }
+summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "\25B8"; color: var(--ink3); margin-right: 8px; transition: transform .15s; }
+details[open] > summary::before { transform: rotate(90deg); }
+summary .right { margin-left: auto; font-weight: 500; color: var(--ink2); font-size: 13px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.chip { border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 13px; background: var(--surface); }
+.placeholder { border: 1.5px dashed var(--line); color: var(--ink2); }
+.filter { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink2); margin: 0 0 8px; }
+.sev { font-size: 12px; color: var(--ink2); }
+pre.cmd { background: var(--track); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 8px 0 0; font-size: 13px; }
+
+
+/* figures (charts are white-background images, so the box stays white in dark mode too) */
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+.fig { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+.fig img { width: 100%; height: auto; display: block; }
+.fig figcaption { padding: 8px 6px 4px; color: #52514e; font-size: 13px; }
+.kpi .v.txt { font-size: 17px; line-height: 1.35; font-weight: 650; padding: 5px 0 3px; }
+
+
+/* figures (charts are rendered on white so they read the same in light and dark mode) */
+.figgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 12px; margin-top: 12px; }
+.fig { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.fig.wide { grid-column: 1 / -1; }
+.fig img { width: 100%; height: auto; display: block; }
+.fig figcaption { color: #52514e; font-size: 13px; padding: 6px 4px 2px; }
+@media (max-width: 640px) { .figgrid { grid-template-columns: 1fr; } }
+
+/* tooltip */
+#tip { position: fixed; z-index: 10; pointer-events: none; background: var(--ink); color: var(--bg);
+  padding: 6px 10px; border-radius: 6px; font-size: 12px; max-width: 280px; opacity: 0; transition: opacity .08s; }
+
+@media (max-width: 640px) {
+  .hbar { grid-template-columns: 1fr 56px; }
+  .hbar .barwrap { grid-column: 1 / -1; order: 3; }
+  .ba { grid-template-columns: 1fr; }
+  .ba .arrow { transform: rotate(90deg); }
+  h1 { font-size: 24px; }
+}
+@media print {
+  html, body { background: #fff; }
+  .wrap { max-width: none; padding: 0; }
+  .card, .kpi { break-inside: avoid; }
+  .filter { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Data Quality Report: Olist e-commerce ETL</h1>
+  <div class="meta">
+    <span>Generated <b>{{ generated_at }}</b></span>
+    <span>Defects injected <b>{{ injected_at }}</b></span>
+    <span>Seed <b class="mono">{{ seed }}</b></span>
+    <span>Injection rate <b>{{ (rate * 100) | round(2) }}%</b> per defect type</span>
+  </div>
+
+  <div class="card verdict {{ '' if all_ok else 'bad' }}">
+    <div class="icon" aria-hidden="true">{{ '✓' if all_ok else '✗' }}</div>
+    <div>
+      {% if all_ok %}
+      <strong>Pass: the framework found every planted defect and the target is clean.</strong>
+      {{ caught | n }} of {{ injected | n }} injected defects detected ({{ rate_pct | pct }}), {{ extra | n }} false alarms,
+      {{ err_target | n }} errors left in the target, {{ rec_pass }} of {{ rec_total }} reconciliation checks passed.
+      {% else %}
+      <strong>Attention: something did not hold.</strong>
+      Detected {{ caught | n }} of {{ injected | n }}; {{ missed | n }} missed; {{ extra | n }} unexplained extra findings;
+      {{ err_target | n }} errors left in the target; {{ rec_pass }} of {{ rec_total }} reconciliation checks passed.
+      {% for f in rec_fail %}<br>FAIL: {{ f.check }} (expected {{ f.expected }}, got {{ f.actual }}){% endfor %}
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="l">Defects injected</div><div class="v">{{ injected | n }}</div><div class="n">{{ det | length }} defect types</div></div>
+    <div class="kpi"><div class="l">Detected</div><div class="v">{{ caught | n }}</div><div class="n">{{ missed | n }} missed</div></div>
+    <div class="kpi"><div class="l">Detection rate</div><div class="v">{{ rate_pct | pct }}</div><div class="n">{{ extra | n }} false alarms</div></div>
+    <div class="kpi"><div class="l">Checks in framework</div><div class="v">{{ n_checks }}</div><div class="n">{{ n_error_checks }} reject, {{ n_checks - n_error_checks }} warn</div></div>
+    <div class="kpi"><div class="l">Orders quarantined</div><div class="v">{{ (rejected_orders + dup_removed) | n }}</div><div class="n">{{ rejected_orders | n }} rejected + {{ dup_removed | n }} duplicate copies</div></div>
+    <div class="kpi"><div class="l">Reconciliation</div><div class="v">{{ rec_pass }}/{{ rec_total }}</div><div class="n">checks passed</div></div>
+  </div>
+</header>
+
+<!-- ============ Q1 ============ -->
+<h2 id="detect">1. Can the framework detect problems automatically?</h2>
+<p class="sub">Six kinds of defects were planted at random into untouched Olist data. The checks never saw the list of planted rows; it is compared only afterwards.</p>
+<div class="card">
+  <div class="tablewrap">
+  <table>
+    <thead><tr>
+      <th>Defect</th><th>Caught by check</th><th class="num">Injected</th><th class="num">Caught</th>
+      <th class="num">Missed</th><th class="num">Extra</th><th>Detection rate</th>
+    </tr></thead>
+    <tbody>
+    {% for r in det %}
+    <tr>
+      <td>{{ r.label }}</td>
+      <td><code>{{ r.check }}</code></td>
+      <td class="num">{{ r.injected | n }}</td>
+      <td class="num">{{ r.caught | n }}</td>
+      <td class="num">{{ r.missed | n }}</td>
+      <td class="num">{{ r.extra | n }}</td>
+      <td><div class="barcell">
+        <div class="track" data-tip="{{ r.caught | n }} of {{ r.injected | n }} planted rows were flagged"><div class="fill" style="width: {{ (r.detection_rate or 0) * 100 }}%"></div></div>
+        <span class="pct">{{ ((r.detection_rate or 0) * 100) | round(0) | int }}%</span>
+      </div></td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="small muted" style="margin:10px 0 0">Missed = planted but not flagged. Extra = flagged but not planted (natural problems already in the Olist data, or false alarms).</p>
+</div>
+
+<!-- ============ coverage ============ -->
+<h2 id="checks">The checks</h2>
+<p class="sub">{{ n_checks }} SQL checks run on staging and again on the target. Checks that <em>reject</em> rows are errors; checks that only <em>report</em> are warnings.</p>
+<div class="card">
+  <label class="filter"><input type="checkbox" id="onlyFound"> Only show checks that found something</label>
+  <div class="tablewrap">
+  <table id="checkTable">
+    <thead><tr><th>Category</th><th>Check</th><th>Table</th><th>Type</th><th class="num">Staging</th><th class="num">Target</th></tr></thead>
+    <tbody>
+    {% for c in checks %}
+    <tr data-found="{{ 1 if (c.staging or c.target) else 0 }}">
+      <td>{{ c.category }}</td>
+      <td><code>{{ c.name }}</code></td>
+      <td>{{ c.table }}</td>
+      <td class="sev">{{ 'reject' if c.severity == 'error' else 'warn' }}</td>
+      <td class="num">{{ c.staging | n }}</td>
+      <td class="num">{{ c.target | n }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<h3 style="margin-top:24px">Examples of what the framework reports</h3>
+<div class="card">
+  {% for e in examples %}
+  <details>
+    <summary>{{ e.label }} <span class="right"><code>{{ e.check }}</code></span></summary>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Record key</th><th>Detail</th></tr></thead>
+      <tbody>{% for r in e.rows %}<tr><td class="mono">{{ r.key }}</td><td>{{ r.detail }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </details>
+  {% endfor %}
+</div>
+
+{% if warnings %}
+<h3 style="margin-top:24px">Real problems already in the Olist data</h3>
+<p class="sub">Nobody planted these. They are reported as warnings and the rows are kept in the target.</p>
+<div class="card"><div class="tablewrap">
+  <table>
+    <thead><tr><th>Check</th><th>Table</th><th>What it means</th><th class="num">In staging</th><th class="num">Kept in target</th></tr></thead>
+    <tbody>{% for w in warnings %}
+    <tr><td><code>{{ w.name }}</code></td><td>{{ w.table }}</td><td>{{ w.note }}</td><td class="num">{{ w.staging | n }}</td><td class="num">{{ w.target | n }}</td></tr>
+    {% endfor %}</tbody>
+  </table>
+</div></div>
+{% endif %}
+
+<!-- ============ ETL ============ -->
+<h2 id="etl">2. What happened to the data (ETL and quarantine)</h2>
+<p class="sub">Every row either reaches the target or is quarantined with a reason. Nothing disappears.</p>
+<div class="card">
+  <div class="legend">
+    <span><i class="sw" style="background:var(--blue)"></i>Loaded into target</span>
+    <span><i class="sw" style="background:var(--orange)"></i>Quarantined</span>
+  </div>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Table</th><th class="num">Staging</th><th class="num">Target</th><th class="num">Quarantined</th><th>Split</th><th class="num">Share</th></tr></thead>
+    <tbody>
+    {% for f in flow %}
+    <tr>
+      <td>{{ f.table }}</td>
+      <td class="num">{{ f.staging | n }}</td>
+      <td class="num">{{ f.target | n }}</td>
+      <td class="num">{{ f.quarantined | n }}</td>
+      <td><div class="seg" role="img" aria-label="{{ f.table }}: {{ f.target | n }} loaded, {{ f.quarantined | n }} quarantined"
+               data-tip="{{ f.target | n }} loaded, {{ f.quarantined | n }} quarantined">
+            <span class="t" style="flex: {{ f.target }}"></span>{% if f.quarantined %}<span class="q" style="flex: {{ f.quarantined }}"></span>{% endif %}
+          </div></td>
+      <td class="num">{{ f.pct | pct(2) }}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="small muted" style="margin:10px 0 0">Orders are all-or-nothing: if an order or any of its items, payments or reviews has an error, the whole order moves to quarantine. That is why payments and reviews lose rows even though no defect was planted in them.</p>
+</div>
+
+<h3 style="margin-top:24px">Why orders were quarantined</h3>
+<div class="card">
+  {% for c in causes %}
+  <div class="hbar">
+    <div class="name">{{ c.label }}</div>
+    <div class="barwrap"><div class="bar {{ 'dup' if c.is_dup else '' }}" style="width: {{ (100 * c.n / cause_max) | round(1) }}%" data-tip="{{ c.n | n }} {{ 'extra copies removed' if c.is_dup else 'orders rejected' }}"></div></div>
+    <div class="val">{{ c.n | n }}</div>
+  </div>
+  {% endfor %}
+  <p class="small muted" style="margin:10px 0 0">Grey = duplicate copies (the first copy is kept). Blue = whole orders rejected.</p>
+</div>
+
+<!-- ============ before/after ============ -->
+<h2 id="after">Before and after</h2>
+<p class="sub">The same checks, run on staging and then on the cleaned target.</p>
+<div class="card ba">
+  <div class="box"><div class="muted small">Error findings in staging</div><div class="big">{{ err_staging | n }}</div></div>
+  <div class="arrow" aria-hidden="true">→</div>
+  <div class="box"><div class="muted small">Error findings in target</div><div class="big">{{ err_target | n }}</div></div>
+</div>
+
+<!-- ============ reconciliation ============ -->
+<h2 id="recon">3. Does source reconcile to target?</h2>
+<p class="sub">{{ rec_pass }} of {{ rec_total }} equations hold. Each group opens to show its checks.</p>
+<div class="card">
+  {% for g in groups %}
+  <details {{ 'open' if g.passed != g.total }}>
+    <summary>{{ g.letter }}. {{ g.title }}
+      <span class="right"><span class="badge {{ 'pass' if g.passed == g.total else 'fail' }}"><i aria-hidden="true">{{ '✓' if g.passed == g.total else '✗' }}</i>{{ g.passed }}/{{ g.total }} {{ 'pass' if g.passed == g.total else 'passed' }}</span></span>
+    </summary>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Result</th><th>Check</th><th class="num">Expected</th><th class="num">Actual</th></tr></thead>
+      <tbody>{% for i in g['items'] %}
+      <tr>
+        <td><span class="badge {{ 'pass' if i.result == 'PASS' else 'fail' }}"><i aria-hidden="true">{{ '✓' if i.result == 'PASS' else '✗' }}</i>{{ i.result }}</span></td>
+        <td>{{ i.check }}</td>
+        <td class="num">{{ '{:,}'.format(i.expected) if i.expected is integer else '{:,.2f}'.format(i.expected) }}</td>
+        <td class="num">{{ '{:,}'.format(i.actual) if i.actual is integer else '{:,.2f}'.format(i.actual) }}</td>
+      </tr>{% endfor %}</tbody>
+    </table></div>
+  </details>
+  {% endfor %}
+</div>
+
+<!-- ============ Q2 ============ -->
+<h2 id="model">4. Can validated data support analysis and prediction?</h2>
+{% if not ml %}
+<p class="sub">This section is filled in by the analysis and model steps, which use only the validated target tables.</p>
+<div class="card placeholder">
+  <span class="badge info"><i aria-hidden="true">◔</i>Not built yet</span>
+  <p style="margin:8px 0 0">Run <code>python -m analytics.eda</code>, <code>python -m analytics.train_model</code> and <code>python -m analytics.compare_dirty_vs_clean</code>, then generate this report again.</p>
+</div>
+{% else %}
+{% set b = ml.best %}
+{% set base = ml.m.split.test_late_rate %}
+<p class="sub">Every number in this section comes from the validated <code>tgt_*</code> tables, except the comparison at the end, which also uses raw staging data on purpose.</p>
+
+<div class="card">
+  <h3>Result</h3>
+  <p style="margin:0">
+    The best model, <b>{{ b.name | lower }}</b>, predicts late deliveries with a ROC-AUC of <b>{{ '%.2f' % b.roc_auc }}</b>
+    and a PR-AUC of <b>{{ '%.2f' % b.pr_auc }}</b>, against {{ '%.2f' % base }} for a model that only knows the late rate.
+    That is {{ 'clearly better than guessing' if b.roc_auc >= 0.7 else ('only modestly better than guessing' if b.roc_auc >= 0.55 else 'no better than guessing') }}.
+    At the chosen threshold it finds <b>{{ (b.recall * 100) | round(0) | int }}%</b> of late orders, and
+    <b>{{ (b.precision * 100) | round(0) | int }}%</b> of the orders it flags really arrive late.
+  </p>
+  <p class="small muted" style="margin:10px 0 0">
+    Target: an order is <em>late</em> if it arrives on a later date than the date promised to the customer.
+    {{ ml.m.n_orders | n }} delivered orders, {{ (ml.m.late_rate * 100) | round(1) }}% late.
+    Split by time: the oldest {{ ml.m.split.train | n }} orders train the models (up to {{ ml.m.split.train_until }}),
+    {{ ml.m.split.validation | n }} choose the threshold, and the newest {{ ml.m.split.test | n }} (from {{ ml.m.split.test_from }}) are used once for the scores below.
+    Inputs are only facts known when the order is placed or approved; delivery dates and reviews are never used.
+  </p>
+</div>
+
+<h3 style="margin-top:24px">Models compared (test set)</h3>
+<div class="card"><div class="tablewrap">
+  <table>
+    <thead><tr><th>Model</th><th class="num">ROC-AUC</th><th class="num">PR-AUC</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">F1</th><th class="num">Training time</th></tr></thead>
+    <tbody>
+    {% for r in ml.m.models %}
+    <tr>
+      <td>{{ r.name }}{% if r.name == ml.m.best %} <span class="badge pass"><i aria-hidden="true">✓</i>selected</span>{% endif %}</td>
+      <td class="num">{{ '%.3f' % r.roc_auc }}</td><td class="num">{{ '%.3f' % r.pr_auc }}</td>
+      <td class="num">{{ '%.2f' % r.precision }}</td><td class="num">{{ '%.2f' % r.recall }}</td><td class="num">{{ '%.2f' % r.f1 }}</td>
+      <td class="num">{{ r.fit_seconds }} s</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  <p class="small muted" style="margin:10px 0 0">Late orders are the minority, so accuracy would be misleading. ROC-AUC: how well late orders are ranked above on-time ones (0.5 = guessing). PR-AUC: the same for the minority class (a guessing model scores {{ '%.2f' % base }}). Precision, recall and F1 use a threshold chosen on the validation set. The winner is picked by validation PR-AUC, never by the test set.</p>
+</div>
+
+{% if ml.roc_pr or ml.importance %}
+<div class="figgrid">
+  {% if ml.roc_pr %}<figure class="fig wide"><img src="{{ ml.roc_pr }}" alt="ROC and precision-recall curves for the models on the test set"></figure>{% endif %}
+  {% if ml.importance %}<figure class="fig"><img src="{{ ml.importance }}" alt="The inputs that matter most for the best model"></figure>{% endif %}
+</div>
+{% endif %}
+
+{% if ml.dvc %}
+{% set d = ml.dvc %}
+<h3 style="margin-top:24px">Does validation change the model?</h3>
+<p class="sub">The same model trained on two versions of the same orders, then scored on the same validated test set. Three random seeds each.</p>
+<div class="card"><div class="tablewrap">
+  <table>
+    <thead><tr><th>Training data</th><th class="num">Training rows</th><th class="num">PR-AUC</th><th class="num">ROC-AUC</th></tr></thead>
+    <tbody>
+      {% for r in [d.clean, d.dirty] %}
+      <tr><td>{{ r.label }}</td><td class="num">{{ r.train_rows | n }}</td>
+        <td class="num">{{ '%.4f' % r.pr_auc }} ± {{ '%.4f' % r.pr_auc_std }}</td>
+        <td class="num">{{ '%.4f' % r.roc_auc }} ± {{ '%.4f' % r.roc_auc_std }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table></div>
+  <p style="margin:10px 0 0">
+    {{ (d.dirty_defective_share * 100) | round(2) }}% of the raw training rows carried a planted defect.
+    {% if d.within_noise %}
+    Training on them <b>did not change model quality beyond run-to-run noise</b> (PR-AUC difference {{ '%+.4f' % d.delta_pr_auc }}).
+    In this experiment validation protects the correctness of the data, not the accuracy of the model.
+    {% elif d.delta_pr_auc > 0 %}
+    Training on validated data scored <b>{{ '%.4f' % d.delta_pr_auc }} higher PR-AUC</b>, more than the noise between seeds.
+    {% else %}
+    Training on the raw data scored {{ '%.4f' % (0 - d.delta_pr_auc) }} <em>higher</em> PR-AUC than validated data, more than the noise between seeds. This is unexpected and worth investigating.
+    {% endif %}
+  </p>
+</div>
+{% endif %}
+
+{% if ml.figs %}
+<h3 style="margin-top:24px">What the validated data looks like</h3>
+<div class="figgrid">
+  {% for f in ml.figs %}
+  <figure class="fig {{ 'wide' if loop.first else '' }}"><img src="{{ f.src }}" alt="{{ f.caption }}"><figcaption>{{ f.caption }}</figcaption></figure>
+  {% endfor %}
+</div>
+{% endif %}
+{% endif %}
+
+<!-- ============ repro ============ -->
+<h2 id="repro">Reproduce this run</h2>
+<div class="card">
+  <p class="small muted" style="margin:0">The seed fixes which rows were corrupted, so the same defects can be planted again.</p>
+<pre class="cmd">python -m src.injection.inject_defects --seed {{ seed }}
+python -m src.staging.load_staging
+python -m src.etl.build_target
+python -m src.etl.reconcile
+python -m reports.generate_report</pre>
+</div>
+
+</div>
+<div id="tip" role="tooltip"></div>
+<script>
+(function () {
+  var tip = document.getElementById('tip');
+  function show(e) {
+    var t = e.target.closest('[data-tip]');
+    if (!t) { tip.style.opacity = 0; return; }
+    tip.textContent = t.getAttribute('data-tip');
+    tip.style.opacity = 1;
+    var x = Math.min(e.clientX + 14, window.innerWidth - 300);
+    tip.style.left = x + 'px'; tip.style.top = (e.clientY + 16) + 'px';
+  }
+  document.addEventListener('mousemove', show);
+  document.addEventListener('mouseleave', function () { tip.style.opacity = 0; });
+
+  var box = document.getElementById('onlyFound');
+  if (box) box.addEventListener('change', function () {
+    document.querySelectorAll('#checkTable tbody tr').forEach(function (tr) {
+      tr.style.display = (box.checked && tr.getAttribute('data-found') === '0') ? 'none' : '';
+    });
+  });
+  window.addEventListener('beforeprint', function () {
+    document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+  });
+})();
+</script>
+</body>
+</html>
