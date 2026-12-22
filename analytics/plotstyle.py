@@ -1,4 +1,3 @@
-"""One consistent look for every chart (light surface, thin marks, quiet grid)."""
 import matplotlib
 
 matplotlib.use("Agg")

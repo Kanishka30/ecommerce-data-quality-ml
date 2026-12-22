@@ -1,18 +1,3 @@
-"""Step 8b: train and evaluate models that predict LATE DELIVERY from validated (target) data.
-
-Split by TIME (never random): oldest 65% of orders train, next 15% validate, newest 20% test.
-The decision threshold is chosen on the validation set only; the test set is touched once.
-
-Metrics (late orders are the minority class, so accuracy would be misleading):
-  ROC-AUC  how well late orders are ranked above on-time ones (0.5 = guessing)
-  PR-AUC   precision-recall area (a guessing model scores the late rate)
-  precision / recall / F1 at the chosen threshold, plus the confusion matrix
-
-Output: reports/output/analytics/metrics.json, roc_pr.png, importance.png, model.joblib
-
-Run from the project root:
-    python -m analytics.train_model
-"""
 import argparse
 import json
 import time

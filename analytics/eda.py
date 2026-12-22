@@ -1,10 +1,3 @@
-"""Step 8d: exploratory data analysis on the VALIDATED target tables.
-
-Output: reports/output/analytics/eda_*.png and eda_summary.json
-
-Run from the project root:
-    python -m analytics.eda
-"""
 import argparse
 import json
 from pathlib import Path

@@ -1,0 +1,212 @@
+[
+  {
+    "check": "missing_order_id",
+    "severity": "error",
+    "table": "orders",
+    "file": "01_missing_values.sql",
+    "findings": 0
+  },
+  {
+    "check": "missing_customer_id",
+    "severity": "error",
+    "table": "orders",
+    "file": "01_missing_values.sql",
+    "findings": 0
+  },
+  {
+    "check": "missing_product_id",
+    "severity": "error",
+    "table": "order_items",
+    "file": "01_missing_values.sql",
+    "findings": 0
+  },
+  {
+    "check": "missing_seller_id",
+    "severity": "error",
+    "table": "order_items",
+    "file": "01_missing_values.sql",
+    "findings": 0
+  },
+  {
+    "check": "missing_price",
+    "severity": "error",
+    "table": "order_items",
+    "file": "01_missing_values.sql",
+    "findings": 0
+  },
+  {
+    "check": "missing_product_category",
+    "severity": "warning",
+    "table": "products",
+    "file": "01_missing_values.sql",
+    "findings": 610
+  },
+  {
+    "check": "duplicate_order_id",
+    "severity": "error",
+    "table": "orders",
+    "file": "02_duplicates.sql",
+    "findings": 0
+  },
+  {
+    "check": "duplicate_customer_id",
+    "severity": "error",
+    "table": "customers",
+    "file": "02_duplicates.sql",
+    "findings": 0
+  },
+  {
+    "check": "duplicate_order_item",
+    "severity": "error",
+    "table": "order_items",
+    "file": "02_duplicates.sql",
+    "findings": 0
+  },
+  {
+    "check": "duplicate_review_id",
+    "severity": "warning",
+    "table": "reviews",
+    "file": "02_duplicates.sql",
+    "findings": 476
+  },
+  {
+    "check": "non_numeric_price",
+    "severity": "error",
+    "table": "order_items",
+    "file": "03_data_types.sql",
+    "findings": 0
+  },
+  {
+    "check": "non_numeric_freight_value",
+    "severity": "error",
+    "table": "order_items",
+    "file": "03_data_types.sql",
+    "findings": 0
+  },
+  {
+    "check": "non_numeric_payment_value",
+    "severity": "error",
+    "table": "payments",
+    "file": "03_data_types.sql",
+    "findings": 0
+  },
+  {
+    "check": "invalid_purchase_timestamp",
+    "severity": "error",
+    "table": "orders",
+    "file": "03_data_types.sql",
+    "findings": 0
+  },
+  {
+    "check": "invalid_delivered_date",
+    "severity": "error",
+    "table": "orders",
+    "file": "03_data_types.sql",
+    "findings": 0
+  },
+  {
+    "check": "negative_price",
+    "severity": "error",
+    "table": "order_items",
+    "file": "04_business_rules.sql",
+    "findings": 0
+  },
+  {
+    "check": "negative_freight_value",
+    "severity": "error",
+    "table": "order_items",
+    "file": "04_business_rules.sql",
+    "findings": 0
+  },
+  {
+    "check": "delivery_before_purchase",
+    "severity": "error",
+    "table": "orders",
+    "file": "04_business_rules.sql",
+    "findings": 0
+  },
+  {
+    "check": "invalid_order_status",
+    "severity": "error",
+    "table": "orders",
+    "file": "04_business_rules.sql",
+    "findings": 0
+  },
+  {
+    "check": "invalid_review_score",
+    "severity": "error",
+    "table": "reviews",
+    "file": "04_business_rules.sql",
+    "findings": 0
+  },
+  {
+    "check": "delivered_without_delivery_date",
+    "severity": "warning",
+    "table": "orders",
+    "file": "04_business_rules.sql",
+    "findings": 6
+  },
+  {
+    "check": "non_positive_payment_value",
+    "severity": "warning",
+    "table": "payments",
+    "file": "04_business_rules.sql",
+    "findings": 7
+  },
+  {
+    "check": "orders_orphan_customer",
+    "severity": "error",
+    "table": "orders",
+    "file": "05_referential_integrity.sql",
+    "findings": 0
+  },
+  {
+    "check": "items_orphan_order",
+    "severity": "error",
+    "table": "order_items",
+    "file": "05_referential_integrity.sql",
+    "findings": 0
+  },
+  {
+    "check": "items_orphan_product",
+    "severity": "error",
+    "table": "order_items",
+    "file": "05_referential_integrity.sql",
+    "findings": 0
+  },
+  {
+    "check": "items_orphan_seller",
+    "severity": "error",
+    "table": "order_items",
+    "file": "05_referential_integrity.sql",
+    "findings": 0
+  },
+  {
+    "check": "payments_orphan_order",
+    "severity": "error",
+    "table": "payments",
+    "file": "05_referential_integrity.sql",
+    "findings": 0
+  },
+  {
+    "check": "reviews_orphan_order",
+    "severity": "error",
+    "table": "reviews",
+    "file": "05_referential_integrity.sql",
+    "findings": 0
+  },
+  {
+    "check": "orders_without_items",
+    "severity": "warning",
+    "table": "orders",
+    "file": "05_referential_integrity.sql",
+    "findings": 701
+  },
+  {
+    "check": "category_not_in_translation",
+    "severity": "warning",
+    "table": "products",
+    "file": "05_referential_integrity.sql",
+    "findings": 13
+  }
+]

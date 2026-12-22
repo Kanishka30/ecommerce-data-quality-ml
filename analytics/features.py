@@ -1,18 +1,3 @@
-"""Step 8a: build the modelling table (one row per DELIVERED order) from the database.
-
-TARGET  late = 1 if the order arrived on a later DATE than the delivery date promised to the customer.
-
-FEATURES use only what is known when the order is placed or approved (no leakage):
-  the promise (est_days), basket (items, price, freight, weight, volume), who/where
-  (customer and seller state), payment, and purchase time.
-  NOT used: delivered date, carrier hand-over date, review score (all known only later).
-
-The SAME function reads the validated target (prefix tgt_) or the dirty staging data
-(prefix stg_), so the two can be compared fairly.
-
-Run from the project root:
-    python -m analytics.features
-"""
 import argparse
 import sqlite3
 

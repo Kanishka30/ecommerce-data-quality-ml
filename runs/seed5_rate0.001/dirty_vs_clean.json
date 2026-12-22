@@ -1,0 +1,32 @@
+{
+  "clean": {
+    "label": "Validated target data",
+    "train_rows": 62396,
+    "roc_auc": 0.7498970261950173,
+    "roc_auc_std": 0.01015970475914083,
+    "pr_auc": 0.09079793057252847,
+    "pr_auc_std": 0.006205833271439359
+  },
+  "dirty": {
+    "label": "Raw staging data (defects left in)",
+    "train_rows": 62787,
+    "roc_auc": 0.74904619326708,
+    "roc_auc_std": 0.009761753172556916,
+    "pr_auc": 0.08878082873188146,
+    "pr_auc_std": 0.005483908920490123
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "test_rows": 19199,
+  "dirty_defective_rows": 480,
+  "dirty_duplicate_rows": 89,
+  "dirty_defective_share": 0.0076448946437956905,
+  "delta_pr_auc": 0.0020171018406470037,
+  "delta_roc_auc": 0.0008508329279373061,
+  "within_noise": true
+}

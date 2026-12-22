@@ -1,12 +1,3 @@
-"""Step 6 of the pipeline: build the HTML report from the database.
-
-Reads (never modifies) db/olist.db and reports/output/injection_manifest.json,
-writes ONE self-contained file: reports/output/report.html
-(no internet needed; works offline, in light and dark mode, and prints to PDF).
-
-Run from the project root:
-    python -m reports.generate_report
-"""
 import argparse
 import base64
 import json

@@ -1,19 +1,3 @@
-"""
-Defect-injection test for your Data Quality framework (SQLite version).
-
-Idea:
-  1. Copy the CLEAN db -> DIRTY db (real data is never touched).
-  2. Inject a known number of defects into DIRTY.
-  3. Run the same SQL checks on both.
-  4. (found in dirty) - (found in clean) must equal (injected). Else the check is broken.
-
-Run:   python dq_defect_injection.py --db olist.db
-Pytest: pytest dq_defect_injection.py --db-path olist.db   (or set env DQ_DB=olist.db)
-Exit code is 1 if any check fails to catch what was injected, so GitHub Actions turns red.
-
-NOTE: tables must be loaded WITHOUT primary/foreign key constraints (pandas to_sql does this),
-otherwise the database itself will refuse the bad rows. That is expected for a staging layer.
-"""
 import argparse
 import json
 import os

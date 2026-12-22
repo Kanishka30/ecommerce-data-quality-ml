@@ -1,0 +1,4969 @@
+{
+  "seed": 2,
+  "created_at_utc": "2026-12-22T07:09:04+00:00",
+  "rate": 0.001,
+  "defect_counts": {
+    "null_customer_id": 132,
+    "orphan_customer_id": 53,
+    "delivery_before_purchase": 92,
+    "negative_price": 103,
+    "text_in_price": 101,
+    "duplicate_orders": 137
+  },
+  "row_counts": {
+    "orders": {
+      "raw": 99441,
+      "injected": 99578
+    },
+    "order_items": {
+      "raw": 112650,
+      "injected": 112650
+    }
+  },
+  "entries": [
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "892e01736ad734f028d207bb6578ff85",
+      "column": "customer_id",
+      "original": "83564e084d6459291605b2d7fd3ef239",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "43126a662685b18c4248ff1c8c58ca94",
+      "column": "customer_id",
+      "original": "cc6aaedb9d848ba9f23c88f455e3556b",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "5133357f704cf088de56cd5671858cf8",
+      "column": "customer_id",
+      "original": "3e6997627c5c910984100b9cb2c304da",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "28ce9f21d700f4d00c2d53fe829911f3",
+      "column": "customer_id",
+      "original": "334ebcfc6dd06afe410b13fef79a87c1",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "5a9f638cae9fc9cd16c2f1e748da4c77",
+      "column": "customer_id",
+      "original": "bab00597e0b0a37f66188dba9063b493",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "7ae0a608cf19552369e575b5ead0c08e",
+      "column": "customer_id",
+      "original": "64d001ccae85a692f946717f8b7a725a",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "81710e0039b0dcda11c1f114e3dda5cf",
+      "column": "customer_id",
+      "original": "1bdfe41bb922828fb6d4eb176ac20071",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "ac1a22ecf24fddae696bfdcda7c2cd61",
+      "column": "customer_id",
+      "original": "24f8c06607e71be236bfd3f6752a7435",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "19d8197e89721596f26906b2a0d324e5",
+      "column": "customer_id",
+      "original": "9ae375d61c8aa75cd1cee7f6949f232e",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "957422760905270c48cddad7bb2b3c63",
+      "column": "customer_id",
+      "original": "55c95424fddde1e4af8153b3ddb9ccd6",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "de810c5a4d708e92e61170e20a7dc100",
+      "column": "customer_id",
+      "original": "f5f3337ca4f2551b44b66ecff52225c5",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "77b062be7c5bd21712905feb8e1cfeed",
+      "column": "customer_id",
+      "original": "b2bed119388167a954382cca36c4777f",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "29195b2e04b68eb25fc8a0fa5d2d81c4",
+      "column": "customer_id",
+      "original": "18e2456b9baae6e47d1c71228a9e30d7",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "934b100257c7c0efcf161c10c6353375",
+      "column": "customer_id",
+      "original": "ab6548be346a683e92de267f21494083",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "fa03e623ac862f8a010b31c379fff90e",
+      "column": "customer_id",
+      "original": "9d419193755e034d735058db0cb195bf",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "1d28af766063913e28a09606c0ee6fee",
+      "column": "customer_id",
+      "original": "c57438c44211c48b6e71a6e50c40ab83",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "4769f915c3d1f25ca67c6a79955b25dd",
+      "column": "customer_id",
+      "original": "62760177f446ab92bf0eae908cab9938",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "d453150b728f3361801ca4a588bf9a86",
+      "column": "customer_id",
+      "original": "4601751d1f69b3849c08916fd2f6b356",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "0838c36e9894cf5d929f58210d5b5bb0",
+      "column": "customer_id",
+      "original": "365adfcd960eaab19ba5e79e34d30b03",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "505a00852bc2f5b6d0b53b7a04c2fbad",
+      "column": "customer_id",
+      "original": "075560cf9df80d1ad1d32ad2e972dc29",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "18050dfa4c5ef22446a2068184b7365b",
+      "column": "customer_id",
+      "original": "7108879872a17e0bdf96b1fee4ac5146",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "0efaa1dd18856769a1bcc489004fbe3b",
+      "column": "customer_id",
+      "original": "a74fe4b2c5b909ee24bdcece5d4bf0f9",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "87673b5ccb20de0a91c28cc461105d76",
+      "column": "customer_id",
+      "original": "4083e8a3321f1d60c4e53d2e837dbe57",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "e6ffd2e2b7cec7d2ad5a419e0fcdd424",
+      "column": "customer_id",
+      "original": "a5840b2c9f11a1361970ed2eeddae1ea",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "77a2e7c36ffbd077e377bba2f76eec9f",
+      "column": "customer_id",
+      "original": "22ec2f799a051918197fc8e40b1c32d9",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "0a20f1ed151eaf6d4f8947f6081e1d02",
+      "column": "customer_id",
+      "original": "57142caed013bdafd75245803296c7f4",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "f3e4f521d6a68def7f89c8e9c8898829",
+      "column": "customer_id",
+      "original": "7675705e45e86c1b4e8778de97056428",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "01c79ae32ef95b276907d99e83fe57e5",
+      "column": "customer_id",
+      "original": "99e2b41b1cc2e2779110f22a874e0416",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "dba7b6050fd3d402855707a3ca296a21",
+      "column": "customer_id",
+      "original": "42a24ac9faf5439824b1a381621ef89f",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "3dfbb4a1925fb940c975dc4c5855a7d2",
+      "column": "customer_id",
+      "original": "ae8db3ad1465ebe372f722f5d3dd5739",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "f85406a2bb15eead2488ba5e488dbaa9",
+      "column": "customer_id",
+      "original": "b181fce3d88831380f95ca8cb2a96945",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "40dabf04200fba9e723d40d5778c2607",
+      "column": "customer_id",
+      "original": "b115289c6d87919f75818000a658c14a",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "afd9fa0beb56962662a48ea1ac7c359c",
+      "column": "customer_id",
+      "original": "370beb82ba0d76cd2e15e6fd9d252abe",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "4b9d1bbbeed0481ecc124c66e355896f",
+      "column": "customer_id",
+      "original": "81d2735c182aa1e22506ec0a4d4995a4",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "a6cc4d40b53f7e99ea8ba03cd33ae60b",
+      "column": "customer_id",
+      "original": "3054e9226cf13ac6a363cd693d9fbfb6",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "50eeaae0716800e6a5e870e9a05edd41",
+      "column": "customer_id",
+      "original": "299e3323af91b6e7411a47b8919b2ce2",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "125976e5bb61accc5b6c27bc74f08d49",
+      "column": "customer_id",
+      "original": "4af27ef16391994086f52893df7af6ce",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "e92dbc16b2df28e1edb1d957392cca07",
+      "column": "customer_id",
+      "original": "959292edcade77d6b60dc8f49f01cd71",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "bec3652605143e5f7e0265d993793eba",
+      "column": "customer_id",
+      "original": "d1f3606bb1135de704d89880f90cc675",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "63f533d511034d27ad176443dc9cfb37",
+      "column": "customer_id",
+      "original": "a50ac73cc4bf43b142096a436514c282",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "9a5c4560113d38eb951d2263795e9506",
+      "column": "customer_id",
+      "original": "9362ea913384dd5e069a7d24a872a7a7",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "68887b90a91e3d256872f6a54a90cfda",
+      "column": "customer_id",
+      "original": "350110bd65be64335e112291bd986a9a",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "b986ced186e623c3fa979ee09cb4d300",
+      "column": "customer_id",
+      "original": "7d8c3a90378f108950bc1f34e987df90",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "2e82339ec0f39a69be776815f3bac508",
+      "column": "customer_id",
+      "original": "66d5a520e4f7af2cdc4f725d8d8ed705",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "01b37f50cf3098b3dd9d0450a188348c",
+      "column": "customer_id",
+      "original": "d5161150c2e2a177eb4d49c4e2ab7990",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "70f2dbf6303969f4c5f6764ab2e778fc",
+      "column": "customer_id",
+      "original": "7c6be5f52c68fffa86b02b20a8df80cb",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "4fd76322a41e4921f6a46978633a8011",
+      "column": "customer_id",
+      "original": "f14f9d6981d8a92cb5376adc1e1eea49",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "65ac166c30ce56f69586b063209ba83f",
+      "column": "customer_id",
+      "original": "f37d8e47c4050ed9d3aa6ac517c4e7a3",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "af32211fd3ca6faa65dcf8f3bd3f53bb",
+      "column": "customer_id",
+      "original": "258d6e98cdbae7ca4da08233d45cd8b6",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "b0fd41f0de4534ebb1756c04ea181aab",
+      "column": "customer_id",
+      "original": "c27adebab19f24ea9f44d01453882eb9",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "a77cca7194eb954b66731eb2541cfd9f",
+      "column": "customer_id",
+      "original": "e589d2ddec56141383e6964017fe1cd2",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "3aa5f858c83b87da83eadc344e12b006",
+      "column": "customer_id",
+      "original": "eb46549d630eae747fd8771f202bc1fe",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "0ba4b12916fc52234012c61ed7ebce94",
+      "column": "customer_id",
+      "original": "73e1d8182bdefebf6613a9b73abb0505",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "fe97236a8a4c033c66e3510e0b5d2736",
+      "column": "customer_id",
+      "original": "3ccf34d50a0b0879b38987657cd3b561",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "b4d847b337890c09d43b616bf0ba2ee3",
+      "column": "customer_id",
+      "original": "178d1d635e061e8ad879f9ed0bdeba01",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "9e3796f27dbab73279e5ae222182f918",
+      "column": "customer_id",
+      "original": "e21c2858333e97c0e5295f10dca326cf",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "ecf009316e34e996bdfdda7d4b87b21e",
+      "column": "customer_id",
+      "original": "3cb04edbb4e95e152836f25c3db1fb4a",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "c717b33977b903c18d81f8ee220ca736",
+      "column": "customer_id",
+      "original": "68fdb170ae3faae5da4b044789eebf01",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "e2cfe4b2af025a2ae3b1d8795f677525",
+      "column": "customer_id",
+      "original": "263e66eb67eddc6a0053b194571427d0",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "fe78b46c19e9737d82d7dc5d7ea6ee77",
+      "column": "customer_id",
+      "original": "6863efdb7b49c05aac8bf15b2fe41f70",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "9684771c67ce7f4d55956a92c0247e5a",
+      "column": "customer_id",
+      "original": "4b40edcfc9c0536cb21fe6b6c862152c",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "600f8e805d1ed7fb72f4f33e3ea812fe",
+      "column": "customer_id",
+      "original": "a2db663a96649cbb12a8df657b52ceda",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "664141bb6dcd20117425954f2bae35ca",
+      "column": "customer_id",
+      "original": "c2d77b06136b5d4135a1c66f6b59e54c",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "5977d8425a6b519d6711a0beeb5a98b2",
+      "column": "customer_id",
+      "original": "8eda6cbc50b3167587a573a6a1242706",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "b7b6e52282e462db3a8fd56c2d27389c",
+      "column": "customer_id",
+      "original": "f79872c7d7a7fbe7efcb6cbcd020de7e",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "8cd7be194601db331acee102c799242f",
+      "column": "customer_id",
+      "original": "4d8923819294bffca3edc507da304801",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "4a185cdda75ec3cc9261553a59e7cfc7",
+      "column": "customer_id",
+      "original": "0e266470a9aa5b96f4bb26e095ea7d2e",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "26bcf00f6206386e2fc106eeaffefb0a",
+      "column": "customer_id",
+      "original": "cc8733d8b80b4bc61bcddedbd7353e0f",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "75b6f8722f53c2f4ec267dfeaaa8808a",
+      "column": "customer_id",
+      "original": "54145958306ea638f01b8f3817d2d434",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "e68bfcd131b9bc3883d94edef69ea9bc",
+      "column": "customer_id",
+      "original": "9ed50d8deab882be4daad281cf37b602",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "1a46a59c4c13f2c52e453f8f490b7840",
+      "column": "customer_id",
+      "original": "96b4bb6bce80210c56debbb88e44f8df",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "039ec885e36627ae6353cfd42a41c5da",
+      "column": "customer_id",
+      "original": "f970cf91aebb424d5389764dbc72d2b1",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "b84a1e6e6311e6c40724fee7551a915b",
+      "column": "customer_id",
+      "original": "5a586d62b6c78b4e174b51854c2e6912",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "076d991923ee938761994a4255f5c5da",
+      "column": "customer_id",
+      "original": "9a22acb51c785b2f42ec2fe871ea3bd2",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "c5883e5be24c4f0627d36a56ed34d190",
+      "column": "customer_id",
+      "original": "7b26f260a1a551e1c66c5c69aec43dca",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "6c2332524797ccf47797e85207250b4a",
+      "column": "customer_id",
+      "original": "f6d7beb5565be70662041ee72f57d9f9",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "7ff67cebd15afdf4aa5e41c4e190ff74",
+      "column": "customer_id",
+      "original": "2618045de24c23bdaa08835f094616e3",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "4f1e72c86c397722120a1cb409714f5e",
+      "column": "customer_id",
+      "original": "908a1fbd0e1813bdb1fb722093e72207",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "6be21280d401645f55cf3310fbffdd35",
+      "column": "customer_id",
+      "original": "0dc854e2d960e065785a2725be47c82e",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "589310d3d488112508a26f3e22ba30ca",
+      "column": "customer_id",
+      "original": "34b7eab1f76104e9b749d01a9a00710c",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "3dadb2b03a23e46461f8a31a340e3476",
+      "column": "customer_id",
+      "original": "4495f22e32870c099614fef57458b2c8",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "42cfc35f78bd1eb6e25d12d8920328f4",
+      "column": "customer_id",
+      "original": "d5bfab9f1388de7fbea1a997b3d1b45f",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "de120713387a2f5797786ebd0795ef04",
+      "column": "customer_id",
+      "original": "013b46f9a2576623a655fd9469b7c583",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "bc045a5fb4a7e572cee50d982efd14bb",
+      "column": "customer_id",
+      "original": "aaacba86f75fde5882829ebf2519fe79",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "2a013a00580ed531afdce681a1ef062d",
+      "column": "customer_id",
+      "original": "a36ab762d57231e279d1287c8270cb20",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "6a105bd695a3bb07a67824cfe3dc263d",
+      "column": "customer_id",
+      "original": "3a880b7d17a31a9db4c65931f8a7674c",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "a459432bc27a00685ec5bec4367f56f4",
+      "column": "customer_id",
+      "original": "6e6795552714215c0204565bb50fc7d2",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "9341630a8687fb3b0cd5483bada2bc98",
+      "column": "customer_id",
+      "original": "0204a63d458a2d9495e82ab5ea7fe40f",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "7001c5d40dac04eddedef23c5d003e44",
+      "column": "customer_id",
+      "original": "2182d65020bc195497d58fc189aff303",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "2ec63bd84c4e873ee8bf8786f4942673",
+      "column": "customer_id",
+      "original": "addf804ff9cb78ba46f8347beb614dfa",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "2f2778a452bf4fc9d460a600c98e648c",
+      "column": "customer_id",
+      "original": "4d2ceb17ba908d924678476c38dceca7",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "8eced972d00b63def0bbacb928d0a52c",
+      "column": "customer_id",
+      "original": "a5d44c20e5806d996ebf9032f9c9d123",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "b64ac23ab101c7a751f630414df68790",
+      "column": "customer_id",
+      "original": "0e842b1aae47b4579c8495a93fe0aae6",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "cdf5bd758b0b7d00fc23b2cd6c92f974",
+      "column": "customer_id",
+      "original": "a9815cf96d3f5d66843244290d03488a",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "81a93b2fa39e104b865b2bc471c16008",
+      "column": "customer_id",
+      "original": "8ac44e9c15d396b8c3c7cbab0fff4536",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "60f6dd1c9030b6132080d65599736d7f",
+      "column": "customer_id",
+      "original": "c3eef4ca760d5f65dfa9f6aa4dbd4794",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "c9151302a710db6b3fd4aa4d140bd264",
+      "column": "customer_id",
+      "original": "387eafcfbf773b220ffc46360520e32b",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "dcaeb1396857c15c0cba7456fb469c3e",
+      "column": "customer_id",
+      "original": "84e06b0b8018523fa9dc798e10d9a1bd",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "edad550f8e089f9f83f9826bd21f1095",
+      "column": "customer_id",
+      "original": "1c874c4cc51fa0c5401a51943cc3a174",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "16b1572a545542ed037c94cdffeaa86f",
+      "column": "customer_id",
+      "original": "a516d10692a7d47e724d6eed02eef99f",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "cc2480ffed97aa0b9a9676f40f9bb1db",
+      "column": "customer_id",
+      "original": "4d36f99640ab0dd5ce16ddc05ea49857",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "8eb07b069f58b196d03364b412ae5314",
+      "column": "customer_id",
+      "original": "769689473aa6afe55f558d59cf032564",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "03368cf33950e57f7da415d43f792e0d",
+      "column": "customer_id",
+      "original": "8399f53660e61c830a30beaf52472f10",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "fd05016059d759a3d1cd9f1068be4907",
+      "column": "customer_id",
+      "original": "3719249e77d08436fe164bcbcd7e2cbf",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "1ab2b1793236a9b4f5033929476665de",
+      "column": "customer_id",
+      "original": "743ba6970529f6e6ac1f5b501be6d573",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "1bac6ce688aa1bcae651dfcfecfe7aef",
+      "column": "customer_id",
+      "original": "81b4ba946ec6aedee06c4cbcdced1842",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "811aa634f1f023214663b65ce71832d1",
+      "column": "customer_id",
+      "original": "efc408cda5ddce99cad68b8e2b141c88",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "68cf478815ffa4303ea186d76a791cdd",
+      "column": "customer_id",
+      "original": "7dac63a33586b73a5c8a449641d77596",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "cebe3ad5dd36961f040f2fff4da454fe",
+      "column": "customer_id",
+      "original": "426e0c1dd50e4b9219aee32f0842a258",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "47c1a8c65d33d1a87433294bea40a81b",
+      "column": "customer_id",
+      "original": "650a53e13d36c61649a28f7547cd5cf3",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "2cb14cadfd564d88f59990e80cd4e81b",
+      "column": "customer_id",
+      "original": "8da4bc4c88bd4d9eb151bd086048f7e7",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "372df3741f14e71ce00b8cb9a28aee67",
+      "column": "customer_id",
+      "original": "14cd94b89c89b4e65cec15efdacc0a88",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "f78c8c3b43d996a8ff2d7be6a2eb5e8a",
+      "column": "customer_id",
+      "original": "2c2e3a0b219594cbfaa91ce4d83fed81",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "60f4971cd353e8200e728e33302cef59",
+      "column": "customer_id",
+      "original": "05c0080971ea51d47c0bd869abebb1e5",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "c18fb51b8721133cae9014ed7923385b",
+      "column": "customer_id",
+      "original": "72238ef20039b25faf6a996475017e5b",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "5e59c927dc00fd6d6f9661fd8736989c",
+      "column": "customer_id",
+      "original": "a7ae8cfbb255712ae4be978b7bfab901",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "7891c58fcaf852455c9b8ed210e31a4c",
+      "column": "customer_id",
+      "original": "48dc27369790df93bccd9e2820025100",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "295b0d5e43bcba38d1f33206d5a40594",
+      "column": "customer_id",
+      "original": "118a36bafb2594116f414e108b340da7",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "cff0989119cf4c7e05ff4e35210f9869",
+      "column": "customer_id",
+      "original": "4e2e0a4987e850cf36488148cd7a8fc5",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "6253925a5ffb2987f7cd545b8023a12a",
+      "column": "customer_id",
+      "original": "31913bb1cdd2cc792604bdcf9fad29f6",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "9df4de8d3f1b15175f64dcfce276ee9b",
+      "column": "customer_id",
+      "original": "ca9478e9327dff66bcc1d47da7d287ed",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "917b7a118e4b00772ecde85cad8b27d6",
+      "column": "customer_id",
+      "original": "24d4e44edd8929a7fcec074b019f3e4b",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "a9884879d65dd954426915174ac439ad",
+      "column": "customer_id",
+      "original": "39c082628d716c7e5d595b2c28ba81ea",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "e6aa8f1226387a88bdcb5b2f0a9f95eb",
+      "column": "customer_id",
+      "original": "f3f77b531814d6223e76a751da84c545",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "7cf4d6735272dc5678263c8d9c1144d4",
+      "column": "customer_id",
+      "original": "90e6e01cd1fecee19196a73260c9f845",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "1eab72eb166f0f84fb07b37a5d044f56",
+      "column": "customer_id",
+      "original": "c920352ccf11e554a9981c919c5f8cad",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "9941c14602ccbe66611b6a4b8fe01d99",
+      "column": "customer_id",
+      "original": "82dd7750451a28d1e779bac86391d1f6",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "7916fec582cddf20c22b688451f880f8",
+      "column": "customer_id",
+      "original": "6eb4835ec4d320eb3f58162e69173cd2",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "d0285226986b03fe9b3076d6649d51f5",
+      "column": "customer_id",
+      "original": "108d8cbbb30750cf961bf635011d9552",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "e8a4ded72862189ee71a1a102a072685",
+      "column": "customer_id",
+      "original": "9664b6f0b225b1992508a18243987f72",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "77bc193fd7a345307735df45566126a6",
+      "column": "customer_id",
+      "original": "b7a97ac8ea9c2fb9e438a076c163d41c",
+      "injected": ""
+    },
+    {
+      "defect": "null_customer_id",
+      "table": "orders",
+      "key": "3096389e5807ca3a952f80c8d2ee788a",
+      "column": "customer_id",
+      "original": "5e7a86473798e8b4112bac5d369cafba",
+      "injected": ""
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "54294e5e2e918ef6ac62494144f35b06",
+      "column": "customer_id",
+      "original": "dbc7759aa7e8ffc99969c2799716c2f2",
+      "injected": "dd6fc0acab8ef44b33912ba0bb84372e"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "8fd4e5a33fff72476612ed992e40725c",
+      "column": "customer_id",
+      "original": "63126b6a8d50c28cfce0eff948f892fe",
+      "injected": "e3f785e33772eca9e43f051aebd4100e"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "68439574f7cf6bd7de0b37d0e1321c7a",
+      "column": "customer_id",
+      "original": "444d998dd9e7d510c9d2372892d89c50",
+      "injected": "3f22428649dfdfdf53d99663213255b1"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "fa390c33c5c4b2d0f270fb0050e8fb40",
+      "column": "customer_id",
+      "original": "4b3457f5d2a5236dcb35f99e0131068e",
+      "injected": "2280f9372388e6dade35ca234fa9d2f4"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "be015610d499d9af10466780adca3472",
+      "column": "customer_id",
+      "original": "d42864495e0ee10245010b654ec4dc14",
+      "injected": "f2a2d4bd57a486441b80e43552fb92a4"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "4aaaefa45fefe779e9ab924f17eb4999",
+      "column": "customer_id",
+      "original": "b2ec0a5ded4fe96d741176331bc08670",
+      "injected": "50fc957a7350654c4d957d0038645753"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "865a538da589ac50d21a0fb922afabdc",
+      "column": "customer_id",
+      "original": "6aedef640dd95d641cc06add41083177",
+      "injected": "6e04cfc12607ab252701f45b8167f312"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "fd6e534b0366ec705a15ccd410063b22",
+      "column": "customer_id",
+      "original": "dc065837be6a4d1d0a51e58fdbd2ffce",
+      "injected": "217d7a0636bbd99ede975a8804f77bd8"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "c619ac0f9cdcfcebdfb9490451166da4",
+      "column": "customer_id",
+      "original": "e5f6020aa61432f0dcb0fcda1c5113d9",
+      "injected": "aaa74fcca26d3efd352563c0279d5c8a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "d68b0945df8ef41eee78fc3a864742da",
+      "column": "customer_id",
+      "original": "cbbf757deb261a38eaba0e76577ba73d",
+      "injected": "bd0a738cc5beb5312be16d66cc20d80a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "b62fb8675350e9d26562d21d74f310bc",
+      "column": "customer_id",
+      "original": "196589770e3a1f3bec937543f965046b",
+      "injected": "b2d9722475e99242fc6b97b48be7f4dd"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "a84565af4cdf9483cc1cf6b94686a95f",
+      "column": "customer_id",
+      "original": "b66124b45e367a0aa230614c0ad309d3",
+      "injected": "b37cb90a0acbde7ef4d2cec3333cdf7d"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "2bcb4add2a785006005bcea7b61559aa",
+      "column": "customer_id",
+      "original": "20c1fa8405b1796b15ae7852d73875e3",
+      "injected": "98a63f2b1a20d3104e2372d97328ff9d"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "3ac2529f6e36838d812d40688453abff",
+      "column": "customer_id",
+      "original": "e27fb9b0ee41169cccf9f0c4b9b7cd6e",
+      "injected": "e39ef6d865cfa46bc9eb71a83f492380"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "f192c53f0f7a62873a327def931c1b55",
+      "column": "customer_id",
+      "original": "c1b625a759273b6c252e40b7a117960b",
+      "injected": "851bf060ea6e871984844763f762ae0a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "05bf4fdb30932b7910144b4359ea9f69",
+      "column": "customer_id",
+      "original": "c61b59e94df1163cac39154ea29f88a9",
+      "injected": "5133fda5f490fa79dd826ccdddfb77d0"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "541d81a8afee2348b192cc10df37367c",
+      "column": "customer_id",
+      "original": "c7148da8b575be2e41e23cb3e34edf5b",
+      "injected": "8a70b116e1177d426cbf50f64b3b145c"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "debd2cf0f83f784ea6c6f0b7c6ed664a",
+      "column": "customer_id",
+      "original": "7f9f7f001ca66df1f762a503a416cc61",
+      "injected": "e50318a97d5a5149558b101a4c70408e"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "db75b87461daf92c7fdf7310f347d229",
+      "column": "customer_id",
+      "original": "31b09f351f1304b76f05c3e4039b4699",
+      "injected": "0e62de86c8d7454e89fea91e684799b0"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "fcf561e89448f1a8553792c6ce5c0e91",
+      "column": "customer_id",
+      "original": "384ec1a8b2a640f5e8fb8dec346f6c4d",
+      "injected": "acc2dfb05b7c78415cd5a45b2fc1164a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "a1304e530c9b94c0ad55e2229b689318",
+      "column": "customer_id",
+      "original": "63a1a915dae7eb2dead5b9481d8d775b",
+      "injected": "c4de796172d2370e61021339f696e2cd"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "9ba82750c563828973f933ffcd80febd",
+      "column": "customer_id",
+      "original": "bc7e3a34cf955557bd1c2ee568aa9cf1",
+      "injected": "576d004765cd2bb8f28a5e8c5f6925f3"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "15008182975b6283817426f03e9f79a7",
+      "column": "customer_id",
+      "original": "9203fb0fa970d00bb279ae3265dac0bc",
+      "injected": "ac2c6aac474d4b03a94a63eebcf23330"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "5f896884b074055bd2e53b9f46fd3d42",
+      "column": "customer_id",
+      "original": "480858488b4a18a4d0aa2eaf2901f009",
+      "injected": "ff22ed48d0d3147c8552cfa8119fead7"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "9f711f8df6632759b268fe6b611ed87f",
+      "column": "customer_id",
+      "original": "125576f56c96afc30bbf1bff503ae516",
+      "injected": "d2dbd1dfecdb2c1d075c116bfc03912e"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "2bafb039d56c1fc02e0aba4ef03e0008",
+      "column": "customer_id",
+      "original": "02c14c4a48266b1cbb810a491954e97d",
+      "injected": "9ea1096293fe3a9c342caa05a7a3d902"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "020c2cd20d09193b79c51797a82aaa3e",
+      "column": "customer_id",
+      "original": "5fd34b6c7233619283197ff572e5e966",
+      "injected": "77cdaad9910df9cf2e8e78bc01d04c9a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "f400946403a78fdd034cf522d3f85512",
+      "column": "customer_id",
+      "original": "be552266bf47bfc6fa6c793fd74006bf",
+      "injected": "0fc4a76c697d663d8d6ed67e14b9df8a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "fe651d656936812bc74e091ac78fd844",
+      "column": "customer_id",
+      "original": "70061eaa82d2b6fff7834940e5dfb6a2",
+      "injected": "19e5b8e71a0805235f8982f57a43ce28"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "bf41eb326b16f1484cf34ab9e3cced8f",
+      "column": "customer_id",
+      "original": "f7959924408235b634284e142e28865e",
+      "injected": "ba5a22eedd92794854d684ca2671e312"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "1e2d70a35f238a2f454d8def1d883d8b",
+      "column": "customer_id",
+      "original": "d3af44d4335d69eaf1c19eb82c832c4a",
+      "injected": "ba389648aab3f06f02d34b5f11d67da1"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "88ef4dd86ce9168daf5579d4f878f93c",
+      "column": "customer_id",
+      "original": "94bcf8baf19461186b00908eaaab6057",
+      "injected": "b4b9dde11669d8a88f9f73a406a152d9"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "169ea2de3034acb7ff710f2ed686841c",
+      "column": "customer_id",
+      "original": "c9443c7ba953a58193efcf1a2a447c00",
+      "injected": "1f34a3d9442001aee1ba160c98736343"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "51ea7d0bdf670aca325bb99bb45c1500",
+      "column": "customer_id",
+      "original": "80b5391bb47785a477daf13c1f0641d6",
+      "injected": "03b41489a891260e8f05d2a41224ceae"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "49b04eb803745cce168dcf5885d2c8de",
+      "column": "customer_id",
+      "original": "7e9a33809ef317ec0fb58c5a74a5ed84",
+      "injected": "e7580bdb9b2b29923aeaf223aac6dcf4"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "b48e71659903550bcf90e87f245cefbb",
+      "column": "customer_id",
+      "original": "3e34d3a2f74fc23f3c0bef7294bb00af",
+      "injected": "5ac961948534e1b358630a46f773cc81"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "2d53b54fb747893711031caffe615f9c",
+      "column": "customer_id",
+      "original": "d8820c41fa55a2229c9d79da5ab99565",
+      "injected": "7fa94f0875557e18a692a2e6c78c01c7"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "1f195e1a5568ef0f4153d95a671a0f91",
+      "column": "customer_id",
+      "original": "b099cf5685910b720ea73ddc4ec9b4c5",
+      "injected": "22b4b7aed2526ba8f16a1fcbafbb25bc"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "bfda845524638cc2eb3e891b4f2ff603",
+      "column": "customer_id",
+      "original": "d87b280bf2fbaf934442f9e05dfbfc94",
+      "injected": "0921454f4ab53b2ae297ac314821543c"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "df8c077268f7f3baaac0892eb3143642",
+      "column": "customer_id",
+      "original": "5bfe800011656c0afb81db64519982db",
+      "injected": "15fdcb4a72074e6a8198f757d6fd188d"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "d321a8cd27052ba26f0ad838ce2b70ac",
+      "column": "customer_id",
+      "original": "1d08a4fd897ccd9642b0d90f3cf9c68f",
+      "injected": "df6efc30d0a2b81432de16f3f8cf9b0e"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "02ed3b96772956405d25c2d35c766c68",
+      "column": "customer_id",
+      "original": "526e982e0217539da2d43a01848404a6",
+      "injected": "317b85d567c76ce407663998c02d1af2"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "37d3bc50f9b68c2cf127f18154258e47",
+      "column": "customer_id",
+      "original": "225b23abfb70a69b61659db685b57bc0",
+      "injected": "07aece36432f8b0a564d33cd9c28357a"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "7d39dfbe41d0fcf4a1bf8a09cfd50a31",
+      "column": "customer_id",
+      "original": "7535ae0b4ff238e6aa4492565c3b5e98",
+      "injected": "4656a4ecf257773ff1f9a3dfb22edab3"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "66528ad3bb480c8959bb478cc37becdd",
+      "column": "customer_id",
+      "original": "ec2c194abaf8d7be12b7f215e2128d0a",
+      "injected": "e644973d77af7e73a24a95149ee92459"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "9202a540dd3900ebeb2ff790e949a54e",
+      "column": "customer_id",
+      "original": "778765c3508c03c80697308b8ba5aa3c",
+      "injected": "78fc96f8520d7ed03c1f3d3cd3ff05ed"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "95a46ee84acaaabcaa312cd198120bc3",
+      "column": "customer_id",
+      "original": "277f75ffd7746b6bb5995478da29cf8f",
+      "injected": "4c697f8f67a7fee7ed63141664d73322"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "109f014817afa47ae23b8b77939cad98",
+      "column": "customer_id",
+      "original": "bc35e0f4c15cb14e16ff761212a5429d",
+      "injected": "56c2f5965f56495ea73429ddd40b8798"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "b460e718be1fd4349fed54e71daebf34",
+      "column": "customer_id",
+      "original": "c168fc2e44475a05d8beb04c4dbc6efb",
+      "injected": "5a67120310feba4f25482932c8e9e685"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "2971bb6c6efc3b1f3eeb90a497cdf2ba",
+      "column": "customer_id",
+      "original": "c845abb0677b86ddd8f3a9f48d6f09fa",
+      "injected": "63b1c953514f8e6557630f443d9b2060"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "f842cb7e4c6dee42ebdaf6c2a81904b6",
+      "column": "customer_id",
+      "original": "ae9c9710188bd3e9362a0954442f36b8",
+      "injected": "f7d05e3fe9a4e362c9d2037b8dda5fed"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "468be8d69d6a7ae5dffc7d6c694370f0",
+      "column": "customer_id",
+      "original": "ccd98f8b088a12d741c792397fab80a0",
+      "injected": "a625b3fcc83e570e8b29abebe08cf148"
+    },
+    {
+      "defect": "orphan_customer_id",
+      "table": "orders",
+      "key": "ce8d55aa1c206156fde37e062c716ea2",
+      "column": "customer_id",
+      "original": "306e7f5a781430174600acfec52a1843",
+      "injected": "877c039b8c6549e65cee28f0ae29a22b"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "ffa1dd31c0e1fd3a1248fe23238eccd5",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-02 23:46:31",
+      "injected": "2018-07-25 18:56:09"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "c5de257a3b1e0eccc238b501b939b9dd",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-29 00:42:38",
+      "injected": "2018-02-16 09:20:11"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "7c0c61f5d61aad026c439caf370a92f2",
+      "column": "order_delivered_customer_date",
+      "original": "2018-06-12 20:38:37",
+      "injected": "2018-05-31 16:18:39"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "a848ecb46fe108b35dd5bd7bf4fdddca",
+      "column": "order_delivered_customer_date",
+      "original": "2018-05-18 00:14:29",
+      "injected": "2018-04-29 19:55:38"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "70a7add6c9655bfb7721ca9623070b7c",
+      "column": "order_delivered_customer_date",
+      "original": "2017-05-15 13:14:09",
+      "injected": "2017-04-23 08:35:21"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "c882b9080c3622f37c41a25458378b69",
+      "column": "order_delivered_customer_date",
+      "original": "2018-04-23 20:48:42",
+      "injected": "2018-04-11 11:10:13"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "922d138450226b11bca8925c60766321",
+      "column": "order_delivered_customer_date",
+      "original": "2017-07-12 17:32:58",
+      "injected": "2017-07-04 23:23:04"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "6a19c9502bf44deb70d04ba20d586866",
+      "column": "order_delivered_customer_date",
+      "original": "2017-05-05 18:35:50",
+      "injected": "2017-04-16 09:53:18"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "354025795ae5d3d171988505159a7843",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-02 18:54:27",
+      "injected": "2017-09-23 08:07:01"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "038f8b45fafa1130d2557e5b8dfd5d71",
+      "column": "order_delivered_customer_date",
+      "original": "2018-07-24 19:06:39",
+      "injected": "2018-07-21 13:00:04"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "268611f7d2f0106b616e88e532e05a2b",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-09 15:42:43",
+      "injected": "2017-11-21 03:30:42"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "d83c0f39f97da394609c05ada10110a8",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-05 20:27:03",
+      "injected": "2017-11-22 12:21:42"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "43bdbd9dc0931d72befdf4765af6c442",
+      "column": "order_delivered_customer_date",
+      "original": "2018-07-24 20:16:54",
+      "injected": "2018-07-01 11:07:02"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "d74283a9b897322afe09916280aca43f",
+      "column": "order_delivered_customer_date",
+      "original": "2018-05-23 14:25:13",
+      "injected": "2018-05-14 19:06:09"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "431d5e312bed6ff804f464a5e0c63cf8",
+      "column": "order_delivered_customer_date",
+      "original": "2018-06-20 23:58:37",
+      "injected": "2018-06-11 21:37:01"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "bf858b59c72c1d556a32320bf0c7a42f",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-30 19:25:53",
+      "injected": "2017-10-09 06:59:30"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "f336c8ae5359af5ad4dc657f0ca2468d",
+      "column": "order_delivered_customer_date",
+      "original": "2017-09-11 16:26:11",
+      "injected": "2017-08-26 19:05:23"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "b2ae4ac79ec215eb7e8a6f680f0e4957",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-19 03:22:53",
+      "injected": "2018-01-04 17:41:13"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "fe3c6e4834730e9f8d50983b1a47a13a",
+      "column": "order_delivered_customer_date",
+      "original": "2017-05-08 20:37:34",
+      "injected": "2017-04-24 11:21:19"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "4d16edc6146d11a43b18720cce159643",
+      "column": "order_delivered_customer_date",
+      "original": "2017-08-29 15:44:39",
+      "injected": "2017-08-23 21:12:55"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "36b513ae01c274c623245660d7069dfa",
+      "column": "order_delivered_customer_date",
+      "original": "2018-05-15 16:28:37",
+      "injected": "2018-04-27 08:44:43"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "501938daca40dd78b00d458bed7f28d2",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-16 20:38:39",
+      "injected": "2017-09-13 08:59:53"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "50049a00b862d9b72dda26d6e7c38d6d",
+      "column": "order_delivered_customer_date",
+      "original": "2018-06-05 18:22:52",
+      "injected": "2018-05-14 17:05:15"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "89bed55dd88d035e3b1b2489862e53cc",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-22 09:35:29",
+      "injected": "2018-01-03 17:03:43"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "fdee82051bea952f280e8f81b6e64f82",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-21 17:05:26",
+      "injected": "2018-02-27 17:08:39"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "90bf0d006edb962cf09943bf3e4ad217",
+      "column": "order_delivered_customer_date",
+      "original": "2017-01-27 11:08:09",
+      "injected": "2017-01-18 17:17:28"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "d929b9d4328102a95137287cab157512",
+      "column": "order_delivered_customer_date",
+      "original": "2018-04-07 01:12:18",
+      "injected": "2018-03-26 01:24:12"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "6734f3eaa326f5b3cfa889862a67c418",
+      "column": "order_delivered_customer_date",
+      "original": "2018-05-15 17:21:23",
+      "injected": "2018-05-09 08:59:51"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "518180932a657bc87784d978e586649b",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-19 21:21:49",
+      "injected": "2018-03-12 14:56:35"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "d468c8e289ec694cf907f29e5291e94f",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-20 18:04:17",
+      "injected": "2017-12-13 16:02:42"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "756e1225dfaad77b4be2985df1ad2a31",
+      "column": "order_delivered_customer_date",
+      "original": "2018-07-12 21:41:36",
+      "injected": "2018-07-05 13:32:37"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "de65887c84d470bbd06abf600e7c7a62",
+      "column": "order_delivered_customer_date",
+      "original": "2017-03-22 13:12:57",
+      "injected": "2017-02-26 17:37:35"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "4eb3e11c28260d8a8524f0513b0ce771",
+      "column": "order_delivered_customer_date",
+      "original": "2018-04-07 00:40:49",
+      "injected": "2018-03-30 14:24:53"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "1e7d79d08a87fbdc49009885f8990ccc",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-29 22:40:38",
+      "injected": "2018-08-18 14:51:23"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "5340b130e66f95396ce83ee3f6d36ee4",
+      "column": "order_delivered_customer_date",
+      "original": "2018-07-31 19:41:14",
+      "injected": "2018-07-26 23:15:29"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "0b9e555377748cc93362b079f2653a42",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-21 18:08:08",
+      "injected": "2017-12-08 22:51:16"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "e0e1cc569a1f7a8ddb27bf2c4168e479",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-22 15:55:43",
+      "injected": "2017-11-27 18:36:43"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "a2b01f72ab3f4fc8831837432d5a0117",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-11 20:19:37",
+      "injected": "2017-12-23 15:58:43"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "a11848157003e277da67e7700e1fb630",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-06 16:45:29",
+      "injected": "2017-09-08 12:16:05"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "ffa4d45e1a7f3bab8004bd703f52a65a",
+      "column": "order_delivered_customer_date",
+      "original": "2018-05-23 14:18:28",
+      "injected": "2018-05-18 01:31:14"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "75cbdf50ad99f2f1770fca4ef27142fe",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-19 18:11:42",
+      "injected": "2017-11-22 08:43:41"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "c0a15de26f8add28b3ebed18a13e6831",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-06 14:19:48",
+      "injected": "2017-11-21 00:43:00"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "b87f290b049eb668936a0f94149a1e2f",
+      "column": "order_delivered_customer_date",
+      "original": "2017-05-29 21:09:52",
+      "injected": "2017-05-20 10:03:07"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "6b0c1e4a670229bb6ad952718c3f7b10",
+      "column": "order_delivered_customer_date",
+      "original": "2017-12-18 20:55:01",
+      "injected": "2017-12-07 18:17:23"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "f7cbba667c1c2d258e79dc28a30368cd",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-15 17:57:57",
+      "injected": "2018-01-05 18:24:02"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "b9ae09da0b039cc190c9d1cb607a4392",
+      "column": "order_delivered_customer_date",
+      "original": "2017-11-10 20:54:33",
+      "injected": "2017-10-29 10:58:20"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "f5248851770f05fc31f3915accb0bcff",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-14 20:58:21",
+      "injected": "2018-03-05 22:03:04"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "9089ae7edd24a60e79f8bd277e3c654d",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-11 21:18:52",
+      "injected": "2017-12-28 16:15:29"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "08a9de4f4b0ea83738478f16caae7bea",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-02 14:05:51",
+      "injected": "2018-02-18 13:02:25"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "49f02b4e9f14707b1cb78c09ecb89ed3",
+      "column": "order_delivered_customer_date",
+      "original": "2017-05-29 17:27:37",
+      "injected": "2017-04-24 17:46:45"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "25cbaa3b665ea64cc34910aed433b5a5",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-31 16:52:46",
+      "injected": "2018-01-13 17:18:32"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "64a52e5a0f31a4ccfe2f4318f49aa33f",
+      "column": "order_delivered_customer_date",
+      "original": "2018-07-13 20:32:53",
+      "injected": "2018-07-04 22:14:45"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "f5ccdd828561c205992f7e38be419560",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-09 18:39:00",
+      "injected": "2017-09-26 16:20:41"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "f9346cc813c4d1d8450517f507602e60",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-25 15:42:11",
+      "injected": "2018-03-19 21:08:52"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "6f535066d76606a03524581e88087ce1",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-20 19:50:42",
+      "injected": "2018-08-13 07:41:09"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "b1d6b79bb981ccf6f6d824232cfc3884",
+      "column": "order_delivered_customer_date",
+      "original": "2018-02-06 23:18:43",
+      "injected": "2018-02-02 09:50:38"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "e24cdf4aaed31a657aa20c5eb71482aa",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-06 14:35:11",
+      "injected": "2018-02-27 16:26:33"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "b6e424878cf41a8038e095a39f6b790e",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-26 16:43:48",
+      "injected": "2017-10-05 12:54:49"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "50c2a6b25b1df03eff6f7249da47f931",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-24 19:29:50",
+      "injected": "2017-10-15 12:16:46"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "a4b45ae5dd9fc64c6ad2093aa51dbc30",
+      "column": "order_delivered_customer_date",
+      "original": "2017-07-17 17:05:25",
+      "injected": "2017-06-30 01:44:17"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "1775d08d5bb17403e4aa021b892af4fd",
+      "column": "order_delivered_customer_date",
+      "original": "2018-05-16 16:18:57",
+      "injected": "2018-05-09 15:52:03"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "a281208da836ef2c9d23718a7a855a92",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-28 15:52:33",
+      "injected": "2018-08-21 14:53:45"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "7e1513d1c3dcd78268465d40ac95561b",
+      "column": "order_delivered_customer_date",
+      "original": "2017-11-07 20:21:27",
+      "injected": "2017-10-24 00:03:55"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "7b9e72dad7b74f9bc089a7c543d90061",
+      "column": "order_delivered_customer_date",
+      "original": "2017-10-09 19:59:08",
+      "injected": "2017-09-14 21:38:06"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "d8480a959e66ee2eb4420d02a097be49",
+      "column": "order_delivered_customer_date",
+      "original": "2017-11-14 18:38:51",
+      "injected": "2017-10-29 14:29:20"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "6376db8b01455ca1b4a1c3d89ad69316",
+      "column": "order_delivered_customer_date",
+      "original": "2018-03-29 17:24:48",
+      "injected": "2018-02-12 01:51:04"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "78a7adcd1aae3a0e7f0f3b40d27f0aa6",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-18 20:19:03",
+      "injected": "2017-12-31 15:07:34"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "2b3c4e25e8edee43a664159df5afa3ea",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-06 14:28:46",
+      "injected": "2018-07-26 18:51:50"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "e391abb7236a94efed4fc9ac3b2d4b32",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-10 21:32:52",
+      "injected": "2018-08-02 22:08:05"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "ea9f37dbd83c492fc3b37d6b9e6441ad",
+      "column": "order_delivered_customer_date",
+      "original": "2017-06-19 13:46:02",
+      "injected": "2017-06-06 20:23:20"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "bd65649afc908d9afe43db0bcd7c1de5",
+      "column": "order_delivered_customer_date",
+      "original": "2018-04-17 21:08:56",
+      "injected": "2018-04-03 22:51:37"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "6f078a846f0427e42e068e545b56efdf",
+      "column": "order_delivered_customer_date",
+      "original": "2018-07-30 16:32:04",
+      "injected": "2018-07-21 09:31:31"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "bd079e124423421864694666ae29277c",
+      "column": "order_delivered_customer_date",
+      "original": "2017-07-29 16:49:37",
+      "injected": "2017-07-16 21:21:53"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "191fb3bcee4d4df8099e3f29d9ff8197",
+      "column": "order_delivered_customer_date",
+      "original": "2017-06-17 10:33:28",
+      "injected": "2017-05-17 13:35:29"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "d23aab0e21efafc3216ce27c05565a96",
+      "column": "order_delivered_customer_date",
+      "original": "2018-06-04 21:36:47",
+      "injected": "2018-05-23 23:23:31"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "e0ecc24cb9353995d68ef51d9fccc54e",
+      "column": "order_delivered_customer_date",
+      "original": "2017-06-21 16:07:23",
+      "injected": "2017-06-06 21:05:30"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "7d37719edab33266657f56d6739b837e",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-03 16:26:42",
+      "injected": "2018-07-26 09:33:29"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "9e9388221b25d449765ae3b8b908c4dd",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-17 20:41:38",
+      "injected": "2018-08-10 22:15:32"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "b84394f64014d2bc61ef7e890cf10a0a",
+      "column": "order_delivered_customer_date",
+      "original": "2018-02-15 20:13:22",
+      "injected": "2018-02-04 16:04:20"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "ca3a52cf84c312258ff4913f1fe15f1e",
+      "column": "order_delivered_customer_date",
+      "original": "2017-05-25 17:41:52",
+      "injected": "2017-05-07 13:13:51"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "ac2aafdd31bb2367504474de8b1191f3",
+      "column": "order_delivered_customer_date",
+      "original": "2018-06-04 16:56:49",
+      "injected": "2018-05-12 19:07:34"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "11465335eaf9161b2af16053bd18631d",
+      "column": "order_delivered_customer_date",
+      "original": "2017-11-23 19:22:12",
+      "injected": "2017-11-06 23:46:05"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "c6ee046b85d59deed2e71242e970d437",
+      "column": "order_delivered_customer_date",
+      "original": "2018-02-25 13:26:39",
+      "injected": "2018-02-15 22:03:31"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "8905761cac2180526408a54fdd74a54a",
+      "column": "order_delivered_customer_date",
+      "original": "2017-06-28 14:47:03",
+      "injected": "2017-06-16 16:58:00"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "a4a05d9529999a7a1bfc497a2cb1221a",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-07 19:26:42",
+      "injected": "2018-07-04 20:12:24"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "ea677a4ea5963b5e28cab998b15f69a7",
+      "column": "order_delivered_customer_date",
+      "original": "2017-11-16 23:11:44",
+      "injected": "2017-11-09 09:27:02"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "049ede3fc839758e81752a9dacd1f911",
+      "column": "order_delivered_customer_date",
+      "original": "2018-08-10 14:21:32",
+      "injected": "2018-07-30 21:35:18"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "7afce0931219b60595f42a39594359d5",
+      "column": "order_delivered_customer_date",
+      "original": "2018-01-24 23:09:59",
+      "injected": "2018-01-10 10:37:13"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "0c5f595f24dcb36af04ddd9c0655d4ab",
+      "column": "order_delivered_customer_date",
+      "original": "2017-09-05 22:19:31",
+      "injected": "2017-08-27 07:59:28"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "2511cdf205337513507a1863f0098d39",
+      "column": "order_delivered_customer_date",
+      "original": "2017-01-26 21:57:38",
+      "injected": "2017-01-13 21:08:18"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "c5c2232db371b0ad334737e8323958ec",
+      "column": "order_delivered_customer_date",
+      "original": "2018-04-20 20:08:38",
+      "injected": "2018-04-12 15:35:23"
+    },
+    {
+      "defect": "delivery_before_purchase",
+      "table": "orders",
+      "key": "eb3380fa24705b5a44ac256335e66f9f",
+      "column": "order_delivered_customer_date",
+      "original": "2017-08-30 13:22:14",
+      "injected": "2017-08-17 10:37:35"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "e8bf6d7173ae20431feec1819bb00fec|1",
+      "column": "price",
+      "original": "29.00",
+      "injected": "-29.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "4da38cd7084ce9fdeae2412858379255|1",
+      "column": "price",
+      "original": "139.90",
+      "injected": "-139.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "13c6bd504e2a5056f0f471ea7b220507|1",
+      "column": "price",
+      "original": "110.00",
+      "injected": "-110.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "b77827128d71dd90667727cb430e3d5e|1",
+      "column": "price",
+      "original": "199.00",
+      "injected": "-199.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "c7896e235d6efc7e0ea52d3c5abe5cec|1",
+      "column": "price",
+      "original": "229.99",
+      "injected": "-229.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "e086a8e8919e918a3f1968ec76281bcc|1",
+      "column": "price",
+      "original": "115.90",
+      "injected": "-115.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "257041ac42267fca37db236f4d5d7197|1",
+      "column": "price",
+      "original": "30.00",
+      "injected": "-30.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "409bb100cf5efeb2ee6789b1a63589f2|1",
+      "column": "price",
+      "original": "10.99",
+      "injected": "-10.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "c28ccf873b952bc98490e627a34c60f0|1",
+      "column": "price",
+      "original": "99.99",
+      "injected": "-99.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "412fccb2b44a99b36714bca3fef8ad7b|1",
+      "column": "price",
+      "original": "102.00",
+      "injected": "-102.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "21fba9f048e9bc341bb296a44d7e5b2e|1",
+      "column": "price",
+      "original": "39.90",
+      "injected": "-39.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "bb2fd6ac6dfaccc3a730d4ad235b855a|1",
+      "column": "price",
+      "original": "29.90",
+      "injected": "-29.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "5e8dbd76385140aefb062d9ed31c7a75|1",
+      "column": "price",
+      "original": "550.00",
+      "injected": "-550.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "1591f1de66fc6657c009d107db35c4d2|1",
+      "column": "price",
+      "original": "24.99",
+      "injected": "-24.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "be5d9df3cb44dbb469a80581ede808a2|1",
+      "column": "price",
+      "original": "59.00",
+      "injected": "-59.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "f0e12869508b76f983393f9207582cc0|1",
+      "column": "price",
+      "original": "149.00",
+      "injected": "-149.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "1d03e29afa208b835f77145e0348170e|1",
+      "column": "price",
+      "original": "89.00",
+      "injected": "-89.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "babf4b3af8749669fef673abd352fab9|4",
+      "column": "price",
+      "original": "9.12",
+      "injected": "-9.12"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "926c3141255b4979a0e74dca67a38216|1",
+      "column": "price",
+      "original": "41.00",
+      "injected": "-41.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "d20ba57abdbb252ebfe1fad543a12751|1",
+      "column": "price",
+      "original": "193.00",
+      "injected": "-193.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "597c2563d00470ca79904967e0cd6595|1",
+      "column": "price",
+      "original": "62.90",
+      "injected": "-62.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "246a20bc0757d9b447970e67953d675b|1",
+      "column": "price",
+      "original": "199.90",
+      "injected": "-199.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "68b52a722cedcc13598a7fedcbe5a784|1",
+      "column": "price",
+      "original": "95.00",
+      "injected": "-95.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "d4d8bf9bd77c6ad21580adb5a076d0a7|1",
+      "column": "price",
+      "original": "64.90",
+      "injected": "-64.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "0c57cbfd927d9e62af8beee6d48920b7|1",
+      "column": "price",
+      "original": "26.00",
+      "injected": "-26.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "2d48a0bfbce1c7340ddc2571ed138bd5|1",
+      "column": "price",
+      "original": "49.90",
+      "injected": "-49.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "f283e9196449811a7967b7c5d2794418|1",
+      "column": "price",
+      "original": "63.90",
+      "injected": "-63.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "945edc9b56f1a08b87560bf946945f20|1",
+      "column": "price",
+      "original": "250.00",
+      "injected": "-250.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "d1897146cbeab2b888285ca6264056a1|2",
+      "column": "price",
+      "original": "23.99",
+      "injected": "-23.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "d4eff8d7652db5a92efaf867550013ca|1",
+      "column": "price",
+      "original": "89.90",
+      "injected": "-89.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "8ee64ebf7fd7699c94078e53d92ab768|1",
+      "column": "price",
+      "original": "124.43",
+      "injected": "-124.43"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "33e92794c2f37c86b2f1c60065acd75d|1",
+      "column": "price",
+      "original": "129.90",
+      "injected": "-129.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "719027b52e8d8311d1550f3c980dadf9|1",
+      "column": "price",
+      "original": "53.99",
+      "injected": "-53.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "b790cd47d5cb1c9d14ce268a5a076782|1",
+      "column": "price",
+      "original": "22.99",
+      "injected": "-22.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "206dc2e3ed3121cb9271e8922d9650b3|1",
+      "column": "price",
+      "original": "89.00",
+      "injected": "-89.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "0210f3225937e9d7702e0c3fff098b98|1",
+      "column": "price",
+      "original": "13.30",
+      "injected": "-13.30"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "4bb2ee0b9741faceac3deb03a2e53fa6|1",
+      "column": "price",
+      "original": "405.99",
+      "injected": "-405.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "f49d6ccb4f36a6204ff06cab948d268d|2",
+      "column": "price",
+      "original": "59.90",
+      "injected": "-59.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "6cf30e050336c50f368c34da13c9e6a2|1",
+      "column": "price",
+      "original": "98.79",
+      "injected": "-98.79"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "72c98b53f4f357890d8107a06f895d4b|1",
+      "column": "price",
+      "original": "70.90",
+      "injected": "-70.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "96245f4488be31192a246b608e6deec4|1",
+      "column": "price",
+      "original": "99.90",
+      "injected": "-99.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "36b1f4e20647a8599217e502c9ed45e0|1",
+      "column": "price",
+      "original": "54.87",
+      "injected": "-54.87"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "e332eda82fe7ca4e86daf4f71ca785df|3",
+      "column": "price",
+      "original": "190.00",
+      "injected": "-190.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "1e89e2312f1a1fd948c615602f200480|1",
+      "column": "price",
+      "original": "69.00",
+      "injected": "-69.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "21515908d570049ddc9f08416524b09b|1",
+      "column": "price",
+      "original": "49.00",
+      "injected": "-49.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "61a85d9f7f064313ebd87019f7a65903|1",
+      "column": "price",
+      "original": "159.90",
+      "injected": "-159.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "5d97051b2fbe2d850d8c195e054735b4|1",
+      "column": "price",
+      "original": "65.00",
+      "injected": "-65.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "8ba312c27b6123e1c49276f0d9b84598|1",
+      "column": "price",
+      "original": "134.90",
+      "injected": "-134.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "55b6cf8649aab7d7ac9452d6b3318c18|1",
+      "column": "price",
+      "original": "15.00",
+      "injected": "-15.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "394982dd5fcd18831c2428167b924f2d|1",
+      "column": "price",
+      "original": "50.75",
+      "injected": "-50.75"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "3a02f2abd527b2a2b0504aa48bc1b7c2|1",
+      "column": "price",
+      "original": "56.99",
+      "injected": "-56.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "77c43b0d85b0e24c2971c19123249abb|1",
+      "column": "price",
+      "original": "129.90",
+      "injected": "-129.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "d2c0ceb948cf7025d520cbd2c88ba435|1",
+      "column": "price",
+      "original": "116.00",
+      "injected": "-116.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "b6a87380ebe0e02e7ed12272492b3ca0|1",
+      "column": "price",
+      "original": "59.90",
+      "injected": "-59.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "4da4840a1f38aad712a0857596e24b44|2",
+      "column": "price",
+      "original": "79.90",
+      "injected": "-79.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "546d146d8027f96ed859e57ada4c2ff6|1",
+      "column": "price",
+      "original": "78.00",
+      "injected": "-78.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "428b4bc63167af6b36e40101b3633dff|1",
+      "column": "price",
+      "original": "139.93",
+      "injected": "-139.93"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "f3d070c8b094a00980b59d97ff3d95ca|1",
+      "column": "price",
+      "original": "19.99",
+      "injected": "-19.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "18c0e47466dfe911dac270d92d6f55b5|1",
+      "column": "price",
+      "original": "205.60",
+      "injected": "-205.60"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "b422d4bf31b728380653b1ce72e011b3|1",
+      "column": "price",
+      "original": "116.60",
+      "injected": "-116.60"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "5e9d20f05b27d15f099382c8d812e136|1",
+      "column": "price",
+      "original": "41.90",
+      "injected": "-41.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "1afd388dd86a030bd0d2b1d5434978d3|1",
+      "column": "price",
+      "original": "49.90",
+      "injected": "-49.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "c161187ab4f2133d752f8a028b51f74e|1",
+      "column": "price",
+      "original": "70.00",
+      "injected": "-70.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "c209e0dca573bfd5c789e1eaacc8c859|1",
+      "column": "price",
+      "original": "109.90",
+      "injected": "-109.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "efa8ce996bb690cb0a1b1201374b4445|1",
+      "column": "price",
+      "original": "309.90",
+      "injected": "-309.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "116916cf522fb4386293fb7cfa886e7e|1",
+      "column": "price",
+      "original": "449.99",
+      "injected": "-449.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "84f721afdc3f131a097e0b9627de1d71|1",
+      "column": "price",
+      "original": "149.99",
+      "injected": "-149.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "c7575bc6637b30826bd659a47a475a03|1",
+      "column": "price",
+      "original": "44.90",
+      "injected": "-44.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "5fc156541c3cea8af8784a46dbfcd183|1",
+      "column": "price",
+      "original": "64.99",
+      "injected": "-64.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "4ceb9336411700f9568db2ef11bda594|2",
+      "column": "price",
+      "original": "40.00",
+      "injected": "-40.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "b68a6db5c5def0ec7ba68639bf384c82|1",
+      "column": "price",
+      "original": "17.90",
+      "injected": "-17.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "d79f6f82d928f3116b391795f3a4337f|1",
+      "column": "price",
+      "original": "50.00",
+      "injected": "-50.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "66f3359b47e8264aac9b1ab1f7bec4d3|1",
+      "column": "price",
+      "original": "109.99",
+      "injected": "-109.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "420652c95bb5904543369757b02c0b20|1",
+      "column": "price",
+      "original": "69.99",
+      "injected": "-69.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "a03080d29751000dd3e2eab48835af82|1",
+      "column": "price",
+      "original": "42.90",
+      "injected": "-42.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "0e5423b2f5a2083884f519fbd18dd11a|3",
+      "column": "price",
+      "original": "17.37",
+      "injected": "-17.37"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "fc24b77521e400e8290a902026efcc85|2",
+      "column": "price",
+      "original": "80.52",
+      "injected": "-80.52"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "2142bac418a228e6086f5294a8fa88db|1",
+      "column": "price",
+      "original": "14.90",
+      "injected": "-14.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "1c4fa73d581e562be4c787e9d82259cf|1",
+      "column": "price",
+      "original": "23.70",
+      "injected": "-23.70"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "7e19584d74aa3faaf95a90fb32c68502|1",
+      "column": "price",
+      "original": "30.21",
+      "injected": "-30.21"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "2b1d82acc9561318937048bf5ea0a990|1",
+      "column": "price",
+      "original": "59.90",
+      "injected": "-59.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "00a9536682ecb394a3794c1608200803|1",
+      "column": "price",
+      "original": "109.90",
+      "injected": "-109.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "2369c5b46de8023f54b0ffda76b5b033|1",
+      "column": "price",
+      "original": "42.00",
+      "injected": "-42.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "a0e645abd6eb15b02cdf8a5af28ba8f0|1",
+      "column": "price",
+      "original": "26.90",
+      "injected": "-26.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "8c026d542e6e6803115061acaed02330|1",
+      "column": "price",
+      "original": "59.99",
+      "injected": "-59.99"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "013a98b3a668bcef05b98898177f6923|2",
+      "column": "price",
+      "original": "89.00",
+      "injected": "-89.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "9905ce059e67949360fa1d140a67df29|1",
+      "column": "price",
+      "original": "19.95",
+      "injected": "-19.95"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "054df8d1a5ab3cf520be20c25d98f5f4|2",
+      "column": "price",
+      "original": "12.90",
+      "injected": "-12.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "7e73a37d2876badd7341bc42b0c1ac42|1",
+      "column": "price",
+      "original": "110.32",
+      "injected": "-110.32"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "c3a4760791fe90fe58b360dbfc812805|1",
+      "column": "price",
+      "original": "18.90",
+      "injected": "-18.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "233d68955f53ddc70fdd403f7032c093|1",
+      "column": "price",
+      "original": "129.00",
+      "injected": "-129.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "51725d3e4bdfc97e28b40543310da8a3|1",
+      "column": "price",
+      "original": "59.90",
+      "injected": "-59.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "aaa6f66c3f76dbaecfc60183d6a248ed|2",
+      "column": "price",
+      "original": "49.00",
+      "injected": "-49.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "4d81d50f72f166b704ba664c8a1ddbd6|1",
+      "column": "price",
+      "original": "150.00",
+      "injected": "-150.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "1fa40f202d5d233b6491e976c557b822|1",
+      "column": "price",
+      "original": "28.90",
+      "injected": "-28.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "3b4a2b377fe671156cd586637d974f3f|1",
+      "column": "price",
+      "original": "146.00",
+      "injected": "-146.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "e1282f31d9a5f43661a251858c894bf3|1",
+      "column": "price",
+      "original": "110.00",
+      "injected": "-110.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "7daad55127fc91c7f63ae6bd53fe7187|3",
+      "column": "price",
+      "original": "38.95",
+      "injected": "-38.95"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "4b6e9f4a9064668e8c026bf9409993de|1",
+      "column": "price",
+      "original": "42.00",
+      "injected": "-42.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "59c1a8b3cbb65f342ab100aedd060642|1",
+      "column": "price",
+      "original": "49.90",
+      "injected": "-49.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "0ffcdff33eb40b6ce4b6cef424e1c63f|1",
+      "column": "price",
+      "original": "1850.00",
+      "injected": "-1850.00"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "91ba86ad6462c11c5540359db369b048|1",
+      "column": "price",
+      "original": "99.90",
+      "injected": "-99.90"
+    },
+    {
+      "defect": "negative_price",
+      "table": "order_items",
+      "key": "af4de21fc01c7d4570f5bcbbb28cbd75|1",
+      "column": "price",
+      "original": "45.00",
+      "injected": "-45.00"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "fa3e74dbf7c2669de4cbb7d68adcb17b|1",
+      "column": "price",
+      "original": "440.00",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "fb0a15c6b3645581d8535f4f873c7110|1",
+      "column": "price",
+      "original": "194.91",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "bbc45552d5a935c8786792578b3828b2|1",
+      "column": "price",
+      "original": "1319.90",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "a094215e786240fcfefb83d18036a1cd|1",
+      "column": "price",
+      "original": "122.99",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "ff2a353ee8dfd97ba95c73cca4ed2636|1",
+      "column": "price",
+      "original": "50.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "84d7b8f09ab474f27e37c8d220a996be|1",
+      "column": "price",
+      "original": "79.00",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "42bda77d1a64e7ca7759d3bb9dc54843|1",
+      "column": "price",
+      "original": "110.32",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "fd1ddfeca967b94315642dfe5c7545f7|1",
+      "column": "price",
+      "original": "179.99",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "f0ec9e0d0b7dc986a44094cb9ad62d40|1",
+      "column": "price",
+      "original": "39.50",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "1c5ab74a30a7b379ed18bd97d700d84a|1",
+      "column": "price",
+      "original": "31.90",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b522474ba0639dd0385e4918d46ddcba|1",
+      "column": "price",
+      "original": "55.90",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "98757611a90a81b5d191e3e5c78ceca8|1",
+      "column": "price",
+      "original": "52.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "3363886715280209c8fb0bba5cc4ab95|1",
+      "column": "price",
+      "original": "205.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "6e293c815e8f107882d9a0671546697f|1",
+      "column": "price",
+      "original": "219.00",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "dc2b85f0ddea6ef19805bc5d4d599c53|1",
+      "column": "price",
+      "original": "79.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "d35f8048e8ab7b7c8e2080c53fe3cd10|1",
+      "column": "price",
+      "original": "740.00",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "4db6ae4eb4f99f22c2eecfcb62df5e03|1",
+      "column": "price",
+      "original": "45.90",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "7d7450d00dd0f7359d74c86cb5890fd9|1",
+      "column": "price",
+      "original": "116.99",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "a9d045793a3a75774ac0fedb5d7d46c6|1",
+      "column": "price",
+      "original": "139.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "707b67c6036569d9eba912e2c8609ee4|1",
+      "column": "price",
+      "original": "85.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "188dd1b2a12d06a4d0ba5ca87ff47efa|4",
+      "column": "price",
+      "original": "17.80",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "8a47ac4a1254acdb71d857d9d71e4086|1",
+      "column": "price",
+      "original": "258.99",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "3bd40e0c282b7b2b26cf8211b8697490|1",
+      "column": "price",
+      "original": "42.90",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "9537e35e835d4ae6b7b219b8b2e36817|1",
+      "column": "price",
+      "original": "89.98",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "756e696d1e7ff7fd6728f59e92e22651|1",
+      "column": "price",
+      "original": "81.90",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "d2293747fc2b2b42e4fd0d3ffb707ffa|1",
+      "column": "price",
+      "original": "75.00",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "fb6ba131bbeb30fd6db9c8900b5c5b92|1",
+      "column": "price",
+      "original": "39.99",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "f6af781541c4243d56cfd0e0bb073c21|1",
+      "column": "price",
+      "original": "349.90",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "800a5a27188c4ceb9f70a42ce8a556bd|2",
+      "column": "price",
+      "original": "89.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "eecc2228a558c977d240693c7adf6dc2|1",
+      "column": "price",
+      "original": "299.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "5f2641f0b721482098589ada9a3b017a|1",
+      "column": "price",
+      "original": "89.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "83fa35671cfa30d9ed1256b079d0b230|1",
+      "column": "price",
+      "original": "59.90",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "cb6b0165d96a5abe74613ab5e67407ae|1",
+      "column": "price",
+      "original": "59.00",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b727342259c06ae7d97115cb632073bb|1",
+      "column": "price",
+      "original": "29.99",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b240c1bc75d70d50013f23ca255b7ac9|4",
+      "column": "price",
+      "original": "49.99",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "3de2c21eb663e9fe58493944d4e5f8b0|1",
+      "column": "price",
+      "original": "367.52",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "703363ff17a413eaf90c960dc1a750b6|1",
+      "column": "price",
+      "original": "122.99",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "f23155f5fa9b826631c5b8e038b38393|1",
+      "column": "price",
+      "original": "19.99",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "dcbb4f4f03f210340fce92e1f51982a0|1",
+      "column": "price",
+      "original": "34.99",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "7b419fad2990895cf43c738f8e7d2d55|2",
+      "column": "price",
+      "original": "139.90",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "ad1e6579c0a8fffc5d8fe3f60fec72f5|1",
+      "column": "price",
+      "original": "119.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "ad36f179defc59af185b045c6e700ada|1",
+      "column": "price",
+      "original": "129.90",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "88d1a4053f36cee7a806c473458c6c11|1",
+      "column": "price",
+      "original": "48.90",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b174fa32929e4af3622213e835cfa84a|1",
+      "column": "price",
+      "original": "129.00",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "72bc9911258ab2d985943cde67ce4883|1",
+      "column": "price",
+      "original": "179.96",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "64c04b1fbf1d65307ee77fa046ea3b7a|1",
+      "column": "price",
+      "original": "84.90",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b7633aa5145342cd219d1488b70ef2a6|2",
+      "column": "price",
+      "original": "50.00",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "03a4aaab0b783a1be23b30e360c067d4|1",
+      "column": "price",
+      "original": "75.90",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "a807e37413ae762568568100e439cfb6|1",
+      "column": "price",
+      "original": "24.90",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "8c4c8ec2a3220400b0dd56f270c90eea|1",
+      "column": "price",
+      "original": "45.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "3811f683228f7e91c35b0fd2a705af27|1",
+      "column": "price",
+      "original": "220.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "1af76094e8921f4fe77e6ccc5878f313|1",
+      "column": "price",
+      "original": "94.50",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "f62c1d95a213688bbeebb149afd3ad14|1",
+      "column": "price",
+      "original": "69.90",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "c809b7fce9716f7f28909c7d5aca9eab|1",
+      "column": "price",
+      "original": "97.50",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "7f2f81a366f89b37109845799fc5bbf3|1",
+      "column": "price",
+      "original": "40.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "9863811d92f6ae6fdc407813b2e6a285|1",
+      "column": "price",
+      "original": "108.90",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "a8b78b69f09b2a198f5a89c1897f8c72|1",
+      "column": "price",
+      "original": "20.99",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "d61b915b69851aec8a8865f36cfd793e|1",
+      "column": "price",
+      "original": "69.90",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "4ceda92a516e1a970460bedc58d3431d|1",
+      "column": "price",
+      "original": "110.00",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "bf7937a823a3232d50fe7a0520ae8c0c|1",
+      "column": "price",
+      "original": "99.99",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "401aaeb144fdc31e60486809bf917ce5|1",
+      "column": "price",
+      "original": "239.90",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "1c210d8d0ed766032afaef9c51cc04ba|1",
+      "column": "price",
+      "original": "169.99",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "5c5bada3b8df98250966f5a7a584657d|1",
+      "column": "price",
+      "original": "42.57",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "fe52ddd89601a213e982835b2e24e16f|1",
+      "column": "price",
+      "original": "59.90",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "3fb41161786b24f4fd477d6a3af4dedb|1",
+      "column": "price",
+      "original": "84.99",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b72a28958acaa4abcff7b24c1b517c42|2",
+      "column": "price",
+      "original": "95.90",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "1e90f6912f47b660fa57730f3885af08|1",
+      "column": "price",
+      "original": "120.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "9eba9434978d97be47b0b7d006004669|2",
+      "column": "price",
+      "original": "109.00",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "fb1ed0a411ea8819f0de26fd7736873d|1",
+      "column": "price",
+      "original": "143.80",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b25f39c89d2229961d464a9606aa8582|1",
+      "column": "price",
+      "original": "599.90",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "251b17268a3a756c257de7aff90dc882|1",
+      "column": "price",
+      "original": "59.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "42639652d54b502dbe335b7056496d2a|1",
+      "column": "price",
+      "original": "108.00",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "4925d46939ebcbb319898208aa308321|1",
+      "column": "price",
+      "original": "52.51",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "83f40343811b7a7641af81d74e1a7875|1",
+      "column": "price",
+      "original": "55.00",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "0e7fec3052b5bdeace9c7f2eef9df18b|1",
+      "column": "price",
+      "original": "45.00",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b1d6b79bb981ccf6f6d824232cfc3884|1",
+      "column": "price",
+      "original": "25.00",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "858dc2838532d6ec487b622925f25c56|1",
+      "column": "price",
+      "original": "39.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "f1d9bf2ed3273bf0d6bc69ed89d67701|1",
+      "column": "price",
+      "original": "34.99",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b255b9e7f77b7ae98a87260441d2905e|1",
+      "column": "price",
+      "original": "134.50",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "ba6e771c39f5c537cf32b54a8d238c08|1",
+      "column": "price",
+      "original": "24.99",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "b49298f3f28ff2194633444aa6b08cb4|1",
+      "column": "price",
+      "original": "359.60",
+      "injected": "?"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "ca3e242e59ebe1f51d7b8bcb568a38ba|1",
+      "column": "price",
+      "original": "135.00",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "157b4fe03013e7a9db562091a12c2f8d|1",
+      "column": "price",
+      "original": "139.00",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "dcc74da4fd99c9e96c775807b658336d|1",
+      "column": "price",
+      "original": "129.99",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "0dd85c67684153e61d0c14bf865103da|1",
+      "column": "price",
+      "original": "91.55",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "eabf14d3801fb19197cd5305f40fe8c7|1",
+      "column": "price",
+      "original": "96.00",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "8bac7fabc9ec56a6a0a9b74619dd30b7|1",
+      "column": "price",
+      "original": "58.55",
+      "injected": "free"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "5c38655d217f80fb8ad2c39a7c0a816b|1",
+      "column": "price",
+      "original": "78.80",
+      "injected": "abc"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "150da40a26382d8954208e5bd858c285|1",
+      "column": "price",
+      "original": "79.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "a9810da82917af2d9aefd1278f1dcfa0|1",
+      "column": "price",
+      "original": "17.00",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "e64e0f28c8abfe6f9a018e383c11c428|1",
+      "column": "price",
+      "original": "67.99",
+      "injected": "N/A"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "26a25b8924d3410c6237cef523646975|1",
+      "column": "price",
+      "original": "44.00",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "17200822bf0cbc26df339538be1384d5|1",
+      "column": "price",
+      "original": "92.49",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "d522bee95569dfe88b8bdcf435db31ab|1",
+      "column": "price",
+      "original": "134.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "e7438254f9ef8bf2a7e744f84c561452|1",
+      "column": "price",
+      "original": "89.00",
+      "injected": "ten"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "567d581c34bed9ac50925ac1dc53b0c5|1",
+      "column": "price",
+      "original": "129.00",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "8f18c3388d30c472f694e605be95b15d|1",
+      "column": "price",
+      "original": "24.99",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "af7ae6bafcf0885e40e8c5fd1ef4c745|1",
+      "column": "price",
+      "original": "319.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "2204bbb697844bd29a5e76a067ca97bc|1",
+      "column": "price",
+      "original": "29.50",
+      "injected": "--"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "4a6f711cc41643b625414ca5f0d0d111|1",
+      "column": "price",
+      "original": "49.90",
+      "injected": "NULL"
+    },
+    {
+      "defect": "text_in_price",
+      "table": "order_items",
+      "key": "ab537f9c58a21747d30d02a43d2763a7|1",
+      "column": "price",
+      "original": "78.00",
+      "injected": "?"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "b10bb212c9f36af4c11fae51593de14d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "4ab88da80ca7e44f4ef0a97cc756619c",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "217fa08ee792f84b2a3b3a84ee263b0e",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "36b29d751a3c14a1b9be3bf8321412ff",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "bfa5a8f656b7dc663c21308b0bc39212",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "9ff4440ee0d71eac7b46592220856401",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "d6a1328be8ee25bcec02c6c659e41618",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "792759a41151d6118cddc7b809c9da2d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "0260196efc012b1f83d543ba8220d0ee",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "483ad8e78dc16136316aded1f0602031",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e5121f24a3ef1cb4b742aba33736755e",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "df63c768307f82dcc0d2ad7a7d72b2ac",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "ed01b0d507054bcaacdbc689704d3eb5",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a7ee6297799ec44536e8b6bd536818b3",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "bd73b77940b4755971250ad4a3cd95b8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "37c755c6df4b61c5b4cc40361ae57588",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "27e664e45fbc72051ec6482958367303",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "11242fc97afd67d5b5a7e211aad24bb8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "717d28ee12c7c0ef8b384ff1b62b33c7",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "64e24ddb88fc682e81c8c49c6d6600d8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "1ed3c7f08656149896b3e30bff0ad3ab",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "d781433971d92b00f67ae15b2265fabe",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a89e14734d926ba4f06da4c653abf873",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "63c92634b4aa9841e6ef2be29bbebd77",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "bd4408025e544757842c962993ff7104",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "ba58afe54c3a57545b5f30a8f3a83d1c",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "192e8093aeeb86d202c1035db3a5bd48",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "52b7fa35b1e5c8bdea5869804dced415",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "1422a4b4a2aa8b66fd49ff5557200b42",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "2f783e7dd705688d34e7d8b9e5a3e33a",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "fa10d622012a84e70ba55b8d302d10b7",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "93f0b28291bddb8a70034aa5138ddf24",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "1117adefe1d6d759e691b366fa392487",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "898a3c6ae100548e40cb528dd26df687",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e55253f870ba00d40f6f01475ceecd3c",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "11f61eaa0c763460148326fd83749fd0",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "4821d5af4c2ac98b0f70e47c5d845520",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "43d728eec3870f49879d83353cf245d8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "ac284fb15053d666dfb6128354f0e662",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "04f94352a3c9730205d3fa72cb014eb4",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "09dda1ced4a7c14c742c7f2678c36641",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3a97b29009aa1ec54a67fd256b762b14",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "dd00c3116ba05a43a16e3b84a9b1942a",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "b37b51d9ce106d9676b4757abb719d91",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3bdb9c65ca79d76edc98ae76864b3d00",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "6539a21d87787dfca12d638dab136511",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "110d5bc31762806d51b736cb4b58ad75",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e839d1b21d3efdeb377a2689db711b68",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "2ee76a4a1d729880a350fcda807b492b",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3429eb57b35d94a5a9cddd40f94692a2",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "8c264bdab8e3874de8f4af9227b4b982",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "f52085b82745f88592fcf7a4a4733949",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "4d59ce1e8ec1c68f4c79068eb19e1edb",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "37420f333a6877b6e54ea0a728af2542",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "aaf68eb5c1c10c9c1586dfe62bde2991",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "688caf637d0fff2abbdcc0303cd47b1e",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "93d3acc57bd28d53e25e2624c13c470d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "699a054a231f241e711b0ff3bdd1e250",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "4765a33a4ab50002a81f461694f64563",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "8ef9b1e6158c40ee1a00338ed432d6f4",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "dc72db753eb60af9ec0bf9afaf60f36d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "1dbdc102b987762075cb2b4684ee141a",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "0e8f4c0385a96b68bd717e0e2ceb6898",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "c9971f16f56a5775573b08549b2621fb",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "d6000a48fcae57594e206e24ad3db5a8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "f5f23aa3df06d76ce187b4209ea338ea",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "60afca4f94b2edc36d1387fc6887be65",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "0132451f29a10b66a5cf1bacc85f9afe",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "f8e76bb341db0c60411beac8a83f312a",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "689e8820798347950a2649f71c734bd0",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "d00324ba609a8298286edcf713565755",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "0ca4b3b797fddd6288abcd726e5669e3",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "c0a4f59b8df4e3d9d73bc2d28982fb1c",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "5d4f5212371724259b175c9e1a1064fc",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "62903abc3e86fdbe5f815b3d050907bc",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "ac3a8f865ec67b649d66ed5149a41593",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "07320b1c77905dc3d2e11126b143221e",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "01bdc09119b132e176e5c8f2cf68b0ac",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "01e6f40a293da5a9dc11e49695c7541d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "5e724a9bb565d4ccd9078fec28d4fdc8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3282779fe3b8973d9139f7b8fd8e22c0",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e1dc59c8a0073f7889eb0b714c97eacf",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "c01f191e1c46c4246cac196674e22bdc",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "ac17f36b9ec35c47dc44e96558d33dc7",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a2c173a8905b6e8f3c6ea83b7d9c6b91",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a80fa61306ce8d33073362ede148e9ac",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "55f305618744bee9d9287fa844807280",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "5d7d786de9467c8066634d0e7a4a0961",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "049db9aade07d0056ead438e182f2b52",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "16155ce5a2e0a989c3a5a173972eae2f",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "6e4eb025aa5ac0a41d80958001accfaf",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "70e38e6c6f3ff404a97ab901da03db56",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "88889b5ed13afaedce4894ebf3cb6f46",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "79ec99878595baada166992ed3b31ff9",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "371f13dd168ce30a881e0db8cf3929fb",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e7a1c10937aa6080039693c6dd27387d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "b26a79020606ef73722d450c8458f9c0",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a76350c88470281e23e8fb2a32fecd2e",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "23a664501e7b09b619fd2aad09cbc22d",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "9770161a61210c2eaee29c5a572785c3",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "32cf1aa0aa0ea3a91c9779d558515782",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "432ca501b6803f37fe26134bedda2972",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "25b5b0ea53b7d5a2d5712a0d9d0b3649",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "94f94ebc2e26aeea2aa9e8945cb9fb0c",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "42f364e1317053c36378cc534b19ab6e",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3213c825fd43c3d2aa27fed77ef29519",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "fb33708d8796557a556cf63313d6cca6",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "08bdb086a562d4a730e238d0ba09be26",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "2cbc139e18b171e8ef81d14f48800cfd",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "9ecc63b839c404ca47e48f1af1f54702",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e93b6da343b631fcee3f53e6182d96d8",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3712671af76fe8fa80631e4407cc6ab1",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a1d8201182a838255aca3592492761d0",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "22a91acd45f9631dece96eb349f13047",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "4db7592df9b6ac416a36fe91e06682ea",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "fc504e55e65297119164294412b4635a",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "bb4617e746ecc5f06f704eaafaecb955",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "58136c793ec750208197137a718e94f4",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "84ea561a36501265e6a147837868f416",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "bc52ee2d28a015510123067432c70c17",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "2459807af0cad1161d053ae93c170398",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e52f58b44b46886bcfbaecf6e66ba026",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "c1101a911387fc42d24230c28f75f016",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "b551afd1cbe632e6dd51f14132235d27",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a770d40cdf2c021395ec08fc745da209",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "af5135a5de31b24d91e4e3b75b44b896",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "1bba442e5f19a30cd1ee9b84af924df5",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "f2b609cb8300d9cf7f2731582909bd61",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "d3f44296d90a42d3ec4b52b18654e87a",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a9e1e09c442625a16637e162f6d212ca",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "a43da589ba6d3c9eb959a36699088162",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "9f24a452d2f08d94503f8755cc845362",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "d496c7682d606e5b5e371b47849d8ad6",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "3ee9cf1702011ef8cb10312b07124ec7",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "293195bcdbd978c21b548c48185374a7",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "4c1b702493f9e6a8e7ab024bd34ba0d4",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    },
+    {
+      "defect": "duplicate_orders",
+      "table": "orders",
+      "key": "e6e3ea418f0f343e88a3dc62eaf24699",
+      "column": null,
+      "original": null,
+      "injected": "exact duplicate row appended"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "group": "A source",
+    "check": "stg_customers: CSV rows == staging rows",
+    "expected": 99441,
+    "actual": 99441,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_geolocation: CSV rows == staging rows",
+    "expected": 1000163,
+    "actual": 1000163,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_order_items: CSV rows == staging rows",
+    "expected": 112650,
+    "actual": 112650,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_payments: CSV rows == staging rows",
+    "expected": 103886,
+    "actual": 103886,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_reviews: CSV rows == staging rows",
+    "expected": 99224,
+    "actual": 99224,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_orders: CSV rows == staging rows",
+    "expected": 100218,
+    "actual": 100218,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_products: CSV rows == staging rows",
+    "expected": 32951,
+    "actual": 32951,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_sellers: CSV rows == staging rows",
+    "expected": 3095,
+    "actual": 3095,
+    "result": "PASS"
+  },
+  {
+    "group": "A source",
+    "check": "stg_translation: CSV rows == staging rows",
+    "expected": 71,
+    "actual": 71,
+    "result": "PASS"
+  },
+  {
+    "group": "B injection",
+    "check": "orders: raw + injected duplicates == staging",
+    "expected": 100218,
+    "actual": 100218,
+    "result": "PASS"
+  },
+  {
+    "group": "B injection",
+    "check": "order_items: raw == staging",
+    "expected": 112650,
+    "actual": 112650,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "customers: staging == target + quarantined",
+    "expected": 99441,
+    "actual": 99441,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "products: staging == target + quarantined",
+    "expected": 32951,
+    "actual": 32951,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "sellers: staging == target + quarantined",
+    "expected": 3095,
+    "actual": 3095,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "translation: staging == target + quarantined",
+    "expected": 71,
+    "actual": 71,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "orders: staging == target + quarantined",
+    "expected": 100218,
+    "actual": 100218,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "order_items: staging == target + quarantined",
+    "expected": 112650,
+    "actual": 112650,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "payments: staging == target + quarantined",
+    "expected": 103886,
+    "actual": 103886,
+    "result": "PASS"
+  },
+  {
+    "group": "C conservation",
+    "check": "reviews: staging == target + quarantined",
+    "expected": 99224,
+    "actual": 99224,
+    "result": "PASS"
+  },
+  {
+    "group": "D duplicates",
+    "check": "extra order copies quarantined == duplicates injected",
+    "expected": 777,
+    "actual": 777,
+    "result": "PASS"
+  },
+  {
+    "group": "E orders",
+    "check": "raw orders - rejected orders == target orders",
+    "expected": 93739,
+    "actual": 93739,
+    "result": "PASS"
+  },
+  {
+    "group": "F money",
+    "check": "SUM(order_items.price) accepted staging == target",
+    "expected": 12801043.5,
+    "actual": 12801043.5,
+    "result": "PASS"
+  },
+  {
+    "group": "F money",
+    "check": "SUM(order_items.freight_value) accepted staging == target",
+    "expected": 2109726.76,
+    "actual": 2109726.76,
+    "result": "PASS"
+  },
+  {
+    "group": "F money",
+    "check": "SUM(payments.payment_value) accepted staging == target",
+    "expected": 15072527.87,
+    "actual": 15072527.87,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "null_customer_id: injected rows NOT quarantined",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "null_customer_id: injected rows that leaked into target",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "orphan_customer_id: injected rows NOT quarantined",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "orphan_customer_id: injected rows that leaked into target",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "delivery_before_purchase: injected rows NOT quarantined",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "delivery_before_purchase: injected rows that leaked into target",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "negative_price: injected rows NOT quarantined",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "negative_price: injected rows that leaked into target",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "text_in_price: injected rows NOT quarantined",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "G coverage",
+    "check": "text_in_price: injected rows that leaked into target",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  },
+  {
+    "group": "H re-check",
+    "check": "error findings on target",
+    "expected": 0,
+    "actual": 0,
+    "result": "PASS"
+  }
+]

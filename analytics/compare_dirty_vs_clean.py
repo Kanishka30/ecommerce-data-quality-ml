@@ -1,18 +1,3 @@
-"""Step 8c: does validation actually help?  Same model, two training sets, ONE honest test set.
-
-  clean model : trained on the validated target tables (tgt_)
-  dirty model : trained on the raw staging tables (stg_), i.e. with the planted defects still in
-  Both are scored on the SAME test set: the newest 20% of orders from the clean target.
-
-Repeated with 3 random seeds, so a difference can be told apart from noise.
-The effect grows with the share of defective rows: re-run the pipeline with a higher
-`--rate` (e.g. 0.05) to see it clearly.
-
-Output: reports/output/analytics/dirty_vs_clean.json
-
-Run from the project root:
-    python -m analytics.compare_dirty_vs_clean
-"""
 import argparse
 import json
 
@@ -24,7 +9,7 @@ from analytics.features import FEATURES, TARGET, build_features
 from analytics.train_model import pipeline, time_split
 from src.config import load_config
 
-SEEDS = [0, 1, 2]
+SEEDS = [0, 1, 2, 3, 4]
 
 
 def fit_score(train, test, seed):
